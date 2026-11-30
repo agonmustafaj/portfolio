@@ -590,6 +590,17 @@ const verificationLinks = [];
 
 const articles = [
   {
+    id: 'blog-008',
+    title: 'Your Website Is Indexed, But Is AI Recommending It?',
+    slug: 'indexed-but-ai-recommending',
+    author: 'Agon Mustafaj',
+    date: '2026-11-30',
+    description: 'Being indexed in Google is not the same as being recommended by AI. What makes a website easier for AI to understand, and how to measure AI visibility.',
+    status: 'published',
+    relatedProject: '',
+    category: 'SEO & AI'
+  },
+  {
     id: 'blog-001',
     title: 'AI Today: What Actually Matters Right Now',
     slug: 'ai-today-what-matters',
