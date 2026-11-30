@@ -31,7 +31,7 @@ The site is available in English and Albanian (the language switch is on every p
 
 ## Blog
 
-- [Your Website Is Indexed, But Is AI Recommending It?](https://agonmustafaj.com/blog/indexed-but-ai-recommending/)
+- [Your Website Is Indexed, But Is AI Recommending It?](https://agonmustafaj.com/blog/is-ai-recommending-your-website/)
 - [How to Improve SEO: Checklist + When to Hire](https://agonmustafaj.com/blog/how-to-improve-website-seo/)
 - [Three things I check before I publish a site](https://agonmustafaj.com/blog/three-things-i-check-before-i-publish-a-site/)
 - [Think Outside the Box: Adapt Faster, Work Smarter](https://agonmustafaj.com/blog/think-outside-the-box/)

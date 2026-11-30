@@ -592,7 +592,7 @@ const articles = [
   {
     id: 'blog-008',
     title: 'Your Website Is Indexed, But Is AI Recommending It?',
-    slug: 'indexed-but-ai-recommending',
+    slug: 'is-ai-recommending-your-website',
     author: 'Agon Mustafaj',
     date: '2026-11-30',
     description: 'Being indexed in Google is not the same as being recommended by AI. What makes a website easier for AI to understand, and how to measure AI visibility.',
