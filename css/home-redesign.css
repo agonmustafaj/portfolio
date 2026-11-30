@@ -563,10 +563,16 @@ body.home-redesign *:focus-visible {
 
 /* Mobile: more composed circular portrait under CTAs */
 @media (max-width: 959px) {
+  .hr-hero {
+    /* Keep AI portrait away from the About photo card below */
+    padding-bottom: 1.25rem;
+    min-height: 0;
+  }
+
   .hr-hero-visual {
     min-height: 0;
     margin-top: 0.5rem;
-    padding: 1.25rem 0 0.5rem;
+    padding: 1.25rem 0 0;
   }
 
   .hr-sculpture {
@@ -596,6 +602,30 @@ body.home-redesign *:focus-visible {
 
   .hr-sculpture-face img {
     transform: scale(1.04);
+  }
+}
+
+/* Mobile: don't stack AI hero face directly above the About studio photo */
+@media (max-width: 879px) {
+  .hr-about-split {
+    display: flex;
+    flex-direction: column;
+    gap: 2.25rem;
+  }
+
+  /* About copy first → text buffer between the two portraits */
+  .hr-about-split .hr-about-copy {
+    order: -1;
+  }
+
+  #about.hr-section {
+    padding-top: clamp(3.5rem, 12vw, 6rem);
+  }
+
+  .hr-about-split .hr-wallet {
+    max-width: 380px;
+    margin-inline: auto;
+    width: 100%;
   }
 }
 
