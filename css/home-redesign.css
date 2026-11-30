@@ -677,76 +677,176 @@ body.home-redesign *:focus-visible {
 }
 
 .hr-wallet {
-  border: 1px solid var(--hr-border);
-  border-radius: 18px;
-  background: var(--hr-surface);
-  padding: 1.25rem;
+  position: relative;
+  border: 1px solid color-mix(in srgb, var(--hr-border) 80%, var(--hr-blue) 20%);
+  border-radius: 22px;
+  background:
+    linear-gradient(180deg, rgba(85, 119, 255, 0.08), transparent 42%),
+    var(--hr-surface);
+  padding: 0.55rem;
   display: grid;
-  gap: 1rem;
+  gap: 0;
+  overflow: hidden;
+  isolation: isolate;
+  box-shadow:
+    0 0 0 1px rgba(73, 217, 255, 0.04) inset,
+    0 18px 40px -28px rgba(0, 0, 0, 0.75);
+  transition: transform 0.45s var(--hr-ease), border-color 0.35s ease, box-shadow 0.45s ease;
 }
 
-.hr-wallet-top {
-  display: grid;
-  grid-template-columns: 64px 1fr;
-  gap: 0.9rem;
-  align-items: start;
+.hr-wallet::before {
+  content: "";
+  position: absolute;
+  inset: auto -20% -35% -20%;
+  height: 55%;
+  background: radial-gradient(ellipse at 50% 0%, rgba(85, 119, 255, 0.18), transparent 65%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+@media (min-width: 880px) {
+  .hr-wallet {
+    position: sticky;
+    top: calc(var(--hr-nav-h) + 1.25rem);
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .hr-wallet:hover {
+    transform: translateY(-3px);
+    border-color: color-mix(in srgb, var(--hr-blue) 45%, var(--hr-border));
+    box-shadow:
+      0 0 0 1px rgba(73, 217, 255, 0.08) inset,
+      0 24px 48px -24px rgba(0, 0, 0, 0.85),
+      0 0 48px -28px var(--hr-glow);
+  }
+}
+
+.hr-wallet-media {
+  position: relative;
+  z-index: 1;
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 3 / 3.55;
+  background: var(--hr-bg-2);
+}
+
+.hr-wallet-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    transparent 48%,
+    rgba(8, 11, 20, 0.35) 72%,
+    rgba(8, 11, 20, 0.88) 100%
+  );
+  pointer-events: none;
 }
 
 .hr-wallet-avatar {
-  width: 64px;
-  height: 64px;
-  border-radius: 50%;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
-  border: 2px solid var(--hr-blue);
-  background: var(--hr-bg);
+  object-position: center 12%;
+  display: block;
+  transform: scale(1.02);
+  transition: transform 0.7s var(--hr-ease);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .hr-wallet:hover .hr-wallet-avatar {
+    transform: scale(1.06);
+  }
+}
+
+.hr-wallet-body {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 0.35rem;
+  padding: 0.95rem 0.7rem 0.75rem;
+}
+
+.hr-wallet-brand {
+  margin: 0;
 }
 
 .hr-wallet-name {
   margin: 0;
   font-family: var(--hr-font-display);
-  font-size: 1.15rem;
+  font-size: 1.35rem;
   font-weight: 700;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
 }
 
 .hr-wallet-role,
 .hr-wallet-loc {
-  margin: 0.15rem 0 0;
+  margin: 0;
   color: var(--hr-text-2);
   font-size: 0.88rem;
 }
 
+.hr-wallet-loc {
+  color: var(--hr-muted);
+  font-size: 0.8rem;
+}
+
 .hr-wallet-link {
-  color: var(--hr-blue);
-  font-size: 0.9rem;
-  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--hr-cyan);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hr-wallet-link::before {
+  content: "";
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: var(--hr-success);
+  box-shadow: 0 0 0 3px rgba(101, 214, 165, 0.18);
 }
 
 .hr-wallet-socials {
   display: flex;
-  gap: 0.55rem;
+  gap: 0.5rem;
+  margin-top: 0.55rem;
 }
 
 .hr-wallet-socials a {
-  width: 36px;
-  height: 36px;
+  width: 38px;
+  height: 38px;
   display: grid;
   place-items: center;
   border: 1px solid var(--hr-border);
-  border-radius: 8px;
+  border-radius: 11px;
   color: var(--hr-text);
-  transition: border-color 0.2s, color 0.2s;
+  background: rgba(8, 11, 20, 0.35);
+  transition: border-color 0.2s, color 0.2s, background 0.2s, transform 0.25s var(--hr-ease);
 }
 
 .hr-wallet-socials a:hover {
-  border-color: var(--hr-blue);
+  border-color: color-mix(in srgb, var(--hr-cyan) 50%, var(--hr-border));
   color: var(--hr-cyan);
+  background: rgba(73, 217, 255, 0.08);
+  transform: translateY(-2px);
 }
 
 .hr-wallet-actions {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 0.55rem;
+  margin-top: 0.7rem;
+}
+
+.hr-wallet-actions .hr-btn {
+  width: 100%;
 }
 
 .hr-about-copy p {
