@@ -76,7 +76,7 @@
     { label: 'Home', href: '/', page: 'home' },
     { label: 'About', href: '/about/', page: 'about' },
     { label: 'Expertise', href: '/skills/', page: 'skills' },
-    { label: 'Projects', href: 'https://agodev.agonmustafaj.com/#projects', page: 'projects' },
+    { label: 'Projects', href: 'https://agodev.agonmustafaj.com/', page: 'projects' },
     { label: 'Experience', href: '/experience/', page: 'experience' },
     { label: 'Certifications', href: '/certifications/', page: 'certifications' },
     { label: 'AgoDev', href: 'https://agodev.agonmustafaj.com/', page: 'agodev' },
@@ -288,7 +288,7 @@
               '<nav class="hr-footer-nav" aria-label="Footer">' +
                 '<a href="/about/">About</a>' +
                 '<a href="/skills/">Expertise</a>' +
-                '<a href="https://agodev.agonmustafaj.com/#projects">Projects</a>' +
+                '<a href="https://agodev.agonmustafaj.com/">Projects</a>' +
                 '<a href="/experience/">Experience</a>' +
                 '<a href="/education/">Education</a>' +
                 '<a href="/certifications/">Certifications</a>' +
@@ -335,7 +335,7 @@
               '<a href="/improve-seo/">' + tx('footer.improveSeo', 'SEO audit & fixes') + '</a>' +
               '<a href="/seo-freelancer-kosovo/">' + tx('footer.seoKosovo', 'SEO freelancer Kosovo') + '</a>' +
               '<a href="/about/">' + tx('nav.about', 'About') + '</a>' +
-              '<a href="https://agodev.agonmustafaj.com/#projects">' + tx('nav.projects', 'Projects') + '</a>' +
+              '<a href="https://agodev.agonmustafaj.com/">' + tx('nav.projects', 'Projects') + '</a>' +
               '<a href="/skills/">' + tx('nav.skills', 'Skills') + '</a>' +
               '<a href="/contact/">' + tx('nav.contact', 'Contact') + '</a>' +
             '</div>' +

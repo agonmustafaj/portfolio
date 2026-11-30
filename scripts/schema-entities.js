@@ -149,7 +149,7 @@ module.exports = [
           itemOffered: {
             '@type': 'Service',
             name: 'Web development',
-            url: 'https://agodev.agonmustafaj.com/#services'
+            url: 'https://agodev.agonmustafaj.com/'
           }
         },
         {
@@ -165,7 +165,7 @@ module.exports = [
           itemOffered: {
             '@type': 'Service',
             name: 'On-page SEO',
-            url: 'https://agodev.agonmustafaj.com/#services'
+            url: 'https://agodev.agonmustafaj.com/'
           }
         },
         {
@@ -173,7 +173,7 @@ module.exports = [
           itemOffered: {
             '@type': 'Service',
             name: 'Launch and indexing',
-            url: 'https://agodev.agonmustafaj.com/#process'
+            url: 'https://agodev.agonmustafaj.com/'
           }
         },
         {
@@ -181,7 +181,7 @@ module.exports = [
           itemOffered: {
             '@type': 'Service',
             name: 'Search structure',
-            url: 'https://agodev.agonmustafaj.com/#services'
+            url: 'https://agodev.agonmustafaj.com/'
           }
         }
       ]
