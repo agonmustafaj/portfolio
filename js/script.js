@@ -79,7 +79,7 @@
     { label: 'Projects', href: 'https://agodev.agonmustafaj.com/#projects', page: 'projects' },
     { label: 'Experience', href: '/experience/', page: 'experience' },
     { label: 'Certifications', href: '/certifications/', page: 'certifications' },
-    { label: 'AgonDev', href: 'https://agodev.agonmustafaj.com/', page: 'agodev' },
+    { label: 'AgoDev', href: 'https://agodev.agonmustafaj.com/', page: 'agodev' },
     { label: 'Blog', href: '/blog/', page: 'blog' }
   ];
 
@@ -292,7 +292,7 @@
                 '<a href="/experience/">Experience</a>' +
                 '<a href="/education/">Education</a>' +
                 '<a href="/certifications/">Certifications</a>' +
-                '<a href="https://agodev.agonmustafaj.com/">AgonDev</a>' +
+                '<a href="https://agodev.agonmustafaj.com/">AgoDev</a>' +
                 '<a href="/services/">Services</a>' +
                 '<a href="/blog/">Blog</a>' +
                 '<a href="/contact/">Contact</a>' +
