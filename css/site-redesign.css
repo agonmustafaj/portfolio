@@ -421,3 +421,60 @@ body.site-redesign .hr-mobile-menu a.is-active {
     max-width: none;
   }
 }
+
+/* Contact page: profile card + project brief, 2 per row */
+body.site-redesign .contact-duo-wrap {
+  max-width: 1080px;
+}
+
+body.site-redesign .contact-duo {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.35rem;
+  align-items: start;
+}
+
+body.site-redesign .contact-duo .contact-form--card {
+  max-width: none;
+  width: 100%;
+  margin: 0;
+  height: 100%;
+}
+
+body.site-redesign .contact-duo .hr-wallet {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+  position: relative;
+  top: auto;
+}
+
+body.site-redesign .contact-duo-channels {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+body.site-redesign .contact-duo-loc {
+  margin-top: 1.25rem;
+  font-size: 0.9rem;
+}
+
+@media (min-width: 900px) {
+  body.site-redesign .contact-duo {
+    grid-template-columns: minmax(280px, 340px) minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  body.site-redesign .contact-duo .hr-wallet {
+    max-width: none;
+    margin: 0;
+    position: sticky;
+    top: calc(var(--hr-nav-h, 72px) + 1.25rem);
+  }
+
+  body.site-redesign .contact-duo-channels {
+    grid-template-columns: 1fr 1fr;
+  }
+}
