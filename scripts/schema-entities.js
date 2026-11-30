@@ -105,7 +105,7 @@ module.exports = [
     name: 'AgoDev',
     alternateName: 'AgoDev SEO and Web Development',
     description: 'SEO and web development practice in Prishtina, Kosovo, founded by Agon Mustafaj. Technical SEO, on-page SEO, SEO audits and business websites for companies in Kosovo and abroad.',
-    url: 'https://agodev.agonmustafaj.com/service/',
+    url: 'https://agodev.agonmustafaj.com/',
     logo: { '@id': AGODEV_LOGO_ID },
     image: { '@id': AGODEV_LOGO_ID },
     founder: { '@id': PERSON_ID },
