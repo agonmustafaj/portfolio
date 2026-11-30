@@ -105,7 +105,7 @@ module.exports = [
     name: 'AgoDev',
     alternateName: 'AgoDev SEO and Web Development',
     description: 'SEO and web development practice in Prishtina, Kosovo, founded by Agon Mustafaj. Technical SEO, on-page SEO, SEO audits and business websites for companies in Kosovo and abroad.',
-    url: 'https://agodev.agonmustafaj.com/',
+    url: 'https://agodev.agonmustafaj.com/service/',
     logo: { '@id': AGODEV_LOGO_ID },
     image: { '@id': AGODEV_LOGO_ID },
     founder: { '@id': PERSON_ID },
@@ -149,7 +149,7 @@ module.exports = [
           itemOffered: {
             '@type': 'Service',
             name: 'Web development',
-            url: 'https://agodev.agonmustafaj.com/'
+            url: 'https://agodev.agonmustafaj.com/service/'
           }
         },
         {
@@ -165,7 +165,7 @@ module.exports = [
           itemOffered: {
             '@type': 'Service',
             name: 'On-page SEO',
-            url: 'https://agodev.agonmustafaj.com/'
+            url: 'https://agodev.agonmustafaj.com/service/'
           }
         },
         {
@@ -173,7 +173,7 @@ module.exports = [
           itemOffered: {
             '@type': 'Service',
             name: 'Launch and indexing',
-            url: 'https://agodev.agonmustafaj.com/'
+            url: 'https://agodev.agonmustafaj.com/service/'
           }
         },
         {
@@ -181,7 +181,7 @@ module.exports = [
           itemOffered: {
             '@type': 'Service',
             name: 'Search structure',
-            url: 'https://agodev.agonmustafaj.com/'
+            url: 'https://agodev.agonmustafaj.com/service/'
           }
         }
       ]
