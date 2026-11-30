@@ -7,7 +7,7 @@ The site is available in English and Albanian (the language switch is on every p
 ## Services and work
 
 - [AgoDev](https://agodev.agonmustafaj.com/): SEO services and web development, the build process, and client projects already live
-- [Services](https://agonmustafaj.com/services/): technical SEO, on-page SEO and business websites in HTML, CSS and JavaScript
+- [Services](https://agodev.agonmustafaj.com/service/): technical SEO, on-page SEO and business websites in HTML, CSS and JavaScript
 - [Improve your SEO](https://agonmustafaj.com/improve-seo/): paid SEO audit and fixes for existing websites, with indexing, speed, on-page work and reporting
 - [SEO freelancer Kosovo](https://agonmustafaj.com/seo-freelancer-kosovo/): hire an SEO freelancer in Kosovo for audits, ranking fixes and local search
 - [Freelancer in Kosovo](https://agonmustafaj.com/freelancer-kosove/): SEO freelancer and websites for businesses across Kosovo

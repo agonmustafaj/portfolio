@@ -703,7 +703,7 @@ const pageSEO = {
   services: {
     title: 'SEO and Websites for Businesses | Agon Mustafaj',
     description: 'Portfolio overview of SEO and website work for businesses. Full services, projects, process, and the project brief live on AgoDev.',
-    path: '/services/'
+    path: 'https://agodev.agonmustafaj.com/service/'
   },
   freelancer: {
     title: 'SEO Freelancer in Kosovo | Agon Mustafaj',

@@ -293,7 +293,7 @@
                 '<a href="/education/">Education</a>' +
                 '<a href="/certifications/">Certifications</a>' +
                 '<a href="https://agodev.agonmustafaj.com/">AgoDev</a>' +
-                '<a href="/services/">Services</a>' +
+                '<a href="https://agodev.agonmustafaj.com/service/">Services</a>' +
                 '<a href="/blog/">Blog</a>' +
                 '<a href="/contact/">Contact</a>' +
                 '<a href="/cv/">Resume</a>' +
@@ -331,7 +331,7 @@
             '<div class="footer-links">' +
               '<h3>' + tx('footer.navigation', 'Navigation') + '</h3>' +
               '<a href="https://agodev.agonmustafaj.com/">' + tx('nav.agodev', 'AgoDev') + '</a>' +
-              '<a href="/services/">' + tx('nav.services', 'Services') + '</a>' +
+              '<a href="https://agodev.agonmustafaj.com/service/">' + tx('nav.services', 'Services') + '</a>' +
               '<a href="/improve-seo/">' + tx('footer.improveSeo', 'SEO audit & fixes') + '</a>' +
               '<a href="/seo-freelancer-kosovo/">' + tx('footer.seoKosovo', 'SEO freelancer Kosovo') + '</a>' +
               '<a href="/about/">' + tx('nav.about', 'About') + '</a>' +
