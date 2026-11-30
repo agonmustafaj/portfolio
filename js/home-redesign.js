@@ -278,9 +278,21 @@
       scrollHomeClean();
     });
     function onScroll() {
-      btn.classList.toggle('is-visible', window.scrollY > 480);
+      var show = window.scrollY > 480;
+      btn.classList.toggle('is-visible', show);
+      btn.style.bottom = '';
+      if (!show) return;
+      /* Only lift when the fixed control would cover LinkedIn / Facebook */
+      var socials = document.querySelector('.hr-footer-socials');
+      if (!socials) return;
+      var b = btn.getBoundingClientRect();
+      var s = socials.getBoundingClientRect();
+      var overlaps = !(b.right < s.left || b.left > s.right || b.bottom < s.top || b.top > s.bottom);
+      if (!overlaps) return;
+      btn.style.bottom = Math.max(20, window.innerHeight - s.top + 12) + 'px';
     }
     window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
     onScroll();
   }
 
