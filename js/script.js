@@ -962,13 +962,12 @@
       if (cert.validUntil) metaParts.push('Valid until ' + cert.validUntil);
       if (cert.credentialId) metaParts.push('ID: ' + cert.credentialId);
 
-      // Prefer official verification URLs over local PDF mirrors so Google does not
-      // treat /assets/certificates/*.pdf as duplicates without a user canonical.
+      // Prefer official verification URLs over local PDF mirrors when available.
       const certViewUrl = cert.verificationUrl || cert.pdf || '';
       const previewLink = certViewUrl || cert.image || '#';
-      const previewRel = cert.verificationUrl
-        ? 'noopener noreferrer'
-        : (cert.pdf ? 'noopener noreferrer nofollow' : 'noopener noreferrer');
+      // Prefer official verification URLs; local PDF mirrors stay dofollow so
+      // auditors do not flag nofollow + robots Disallow on certificate assets.
+      const previewRel = 'noopener noreferrer';
       const previewClass = 'cert-preview' + (cert.imageFit === 'contain' ? ' cert-preview-contain' : '');
       const preview = cert.image
         ? '<a class="' + previewClass + '" href="' + previewLink + '" target="_blank" rel="' + previewRel + '" aria-label="Open ' + titleDisplay + '">' +
@@ -986,7 +985,7 @@
 
       const buttons = [];
       if (certViewUrl) {
-        const viewRel = cert.verificationUrl ? 'noopener noreferrer' : 'noopener noreferrer nofollow';
+        const viewRel = 'noopener noreferrer';
         const viewLabel = cert.verificationUrl
           ? tx('ui.viewVerification', 'View Verification')
           : tx('ui.viewCertificate', 'View Certificate');
