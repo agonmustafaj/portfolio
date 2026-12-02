@@ -667,11 +667,13 @@
       group.items.push(skill);
     });
 
-    container.innerHTML = groups.map(function (group) {
-      return '<h3 data-i18n="skillcat.' + esc(group.category) + '">' + esc(tx('skillcat.' + group.category, group.category)) + '</h3>' +
+    container.innerHTML = groups.map(function (group, index) {
+      var headingId = 'skill-dir-' + index;
+      return '<section class="skills-directory-group" aria-labelledby="' + headingId + '">' +
+        '<h3 id="' + headingId + '" data-i18n="skillcat.' + esc(group.category) + '">' + esc(tx('skillcat.' + group.category, group.category)) + '</h3>' +
         '<ul>' + group.items.map(function (skill) {
           return '<li><strong>' + esc(skill.name) + '</strong>: <span data-i18n="skill.' + esc(skill.name) + '">' + esc(tx('skill.' + skill.name, skill.description)) + '</span></li>';
-        }).join('') + '</ul>';
+        }).join('') + '</ul></section>';
     }).join('');
   }
 
