@@ -45,8 +45,8 @@ const projects = [
     role: 'Web Developer, web design by Andi Malaj',
     featured: true,
     number: '01',
-    image: '/assets/images/malaj-design.webp',
-    image640: '/assets/images/malaj-design-640.webp'
+    image: '/assets/images/malaj-design.webp?v=20261205photos',
+    image640: '/assets/images/malaj-design-640.webp?v=20261205photos'
   },
   {
     title: 'Pulse',
@@ -57,8 +57,8 @@ const projects = [
     role: 'Web Developer',
     featured: true,
     number: '02',
-    image: '/assets/images/pulse.webp',
-    image640: '/assets/images/pulse-640.webp'
+    image: '/assets/images/pulse.webp?v=20261205photos',
+    image640: '/assets/images/pulse-640.webp?v=20261205photos'
   },
   {
     title: 'Orbit',
@@ -69,8 +69,8 @@ const projects = [
     role: 'Web Developer',
     featured: true,
     number: '03',
-    image: '/assets/images/orbit.webp',
-    image640: '/assets/images/orbit-640.webp'
+    image: '/assets/images/orbit.webp?v=20261205photos',
+    image640: '/assets/images/orbit-640.webp?v=20261205photos'
   },
   {
     title: 'Roofman',
@@ -81,8 +81,8 @@ const projects = [
     role: 'Web Developer',
     featured: true,
     number: '04',
-    image: '/assets/images/roofman.webp',
-    image640: '/assets/images/roofman-640.webp'
+    image: '/assets/images/roofman.webp?v=20261205photos',
+    image640: '/assets/images/roofman-640.webp?v=20261205photos'
   },
   {
     title: 'Mathematics Textbook',
@@ -93,8 +93,8 @@ const projects = [
     role: 'Web Developer',
     featured: true,
     number: '05',
-    image: '/assets/images/mathematics-textbook.webp',
-    image640: '/assets/images/mathematics-textbook-640.webp'
+    image: '/assets/images/mathematics-textbook.webp?v=20261205photos',
+    image640: '/assets/images/mathematics-textbook-640.webp?v=20261205photos'
   },
   {
     title: 'Banesë për Ty',
@@ -105,8 +105,8 @@ const projects = [
     role: 'Web Developer',
     featured: true,
     number: '06',
-    image: '/assets/images/banese-per-ty.webp',
-    image640: '/assets/images/banese-per-ty-640.webp'
+    image: '/assets/images/banese-per-ty.webp?v=20261205photos',
+    image640: '/assets/images/banese-per-ty-640.webp?v=20261205photos'
   },
   {
     title: 'Hoxha Handwerk',
@@ -117,8 +117,8 @@ const projects = [
     role: 'Web Developer',
     featured: true,
     number: '07',
-    image: '/assets/images/hoxha-handwerk.webp',
-    image640: '/assets/images/hoxha-handwerk-640.webp'
+    image: '/assets/images/hoxha-handwerk.webp?v=20261205photos',
+    image640: '/assets/images/hoxha-handwerk-640.webp?v=20261205photos'
   },
   {
     title: 'VisitAlbania',
@@ -129,8 +129,8 @@ const projects = [
     role: 'Web Developer, in collaboration with Drin Kozhani',
     featured: true,
     number: '08',
-    image: '/assets/images/visit-albania.webp',
-    image640: '/assets/images/visit-albania-640.webp'
+    image: '/assets/images/visit-albania.webp?v=20261205photos',
+    image640: '/assets/images/visit-albania-640.webp?v=20261205photos'
   }
 ];
 

@@ -183,7 +183,7 @@ const projects = [
     role: 'Web Developer, web design by Andi Malaj',
     featured: true,
     number: '01',
-    image: '/assets/images/malaj-design.webp'
+    image: '/assets/images/malaj-design.webp?v=20261205photos'
   },
 {
     id: 'proj-007',
@@ -204,7 +204,7 @@ const projects = [
     role: 'Web Developer',
     featured: true,
     number: '02',
-    image: '/assets/images/pulse.webp'
+    image: '/assets/images/pulse.webp?v=20261205photos'
   },
 {
     id: 'proj-008',
@@ -225,7 +225,7 @@ const projects = [
     role: 'Web Developer',
     featured: true,
     number: '03',
-    image: '/assets/images/orbit.webp'
+    image: '/assets/images/orbit.webp?v=20261205photos'
   },
 {
     id: 'proj-005',
@@ -245,7 +245,7 @@ const projects = [
     role: 'Web Developer',
     featured: true,
     number: '04',
-    image: '/assets/images/roofman.webp'
+    image: '/assets/images/roofman.webp?v=20261205photos'
   },
 {
     id: 'proj-006',
@@ -265,7 +265,7 @@ const projects = [
     role: 'Web Developer',
     featured: true,
     number: '05',
-    image: '/assets/images/mathematics-textbook.webp'
+    image: '/assets/images/mathematics-textbook.webp?v=20261205photos'
   },
 {
     id: 'proj-001',
@@ -286,7 +286,7 @@ const projects = [
     role: 'Web Developer',
     featured: true,
     number: '06',
-    image: '/assets/images/banese-per-ty.webp'
+    image: '/assets/images/banese-per-ty.webp?v=20261205photos'
   },
 {
     id: 'proj-002',
@@ -311,7 +311,7 @@ const projects = [
     role: 'Web Developer',
     featured: true,
     number: '07',
-    image: '/assets/images/hoxha-handwerk.webp'
+    image: '/assets/images/hoxha-handwerk.webp?v=20261205photos'
   },
 {
     id: 'proj-003',
@@ -334,7 +334,7 @@ const projects = [
     role: 'Web Developer, in collaboration with Drin Kozhani',
     featured: true,
     number: '08',
-    image: '/assets/images/visit-albania.webp'
+    image: '/assets/images/visit-albania.webp?v=20261205photos'
   }
 ]
 
