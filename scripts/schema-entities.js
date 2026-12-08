@@ -85,8 +85,8 @@ module.exports = [
   {
     '@type': 'ImageObject',
     '@id': PERSON_IMAGE_ID,
-    url: SITE + '/assets/images/agon-mustafaj.jpg',
-    contentUrl: SITE + '/assets/images/agon-mustafaj.jpg',
+    url: SITE + '/assets/images/agon-mustafaj-about.jpg',
+    contentUrl: SITE + '/assets/images/agon-mustafaj-about.jpg',
     width: 940,
     height: 1254,
     encodingFormat: 'image/jpeg',
