@@ -94,10 +94,19 @@ body.home-redesign *:focus-visible {
 }
 
 /* Solid bar over light screenshots / content pages (site-redesign) */
-body.site-redesign .hr-nav.is-scrolled {
+body.site-redesign .hr-nav.is-scrolled,
+body.site-redesign .hr-nav {
   background: var(--hr-bg);
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
+}
+
+@media (max-width: 1099px) {
+  body.site-redesign .hr-nav {
+    background: var(--hr-bg);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
 }
 
 .hr-nav-inner {
