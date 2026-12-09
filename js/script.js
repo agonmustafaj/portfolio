@@ -295,6 +295,7 @@
                 '<a href="https://agodev.agonmustafaj.com/">AgoDev</a>' +
                 '<a href="https://agodev.agonmustafaj.com/service/">Services</a>' +
                 '<a href="/blog/">Blog</a>' +
+                '<a href="/case-studies/on-page-technical-seo-ai-search/">SEO Case Study</a>' +
                 '<a href="/contact/">Contact</a>' +
                 '<a href="/cv/">Resume</a>' +
                 '<a href="/license/">License</a>' +
@@ -345,6 +346,7 @@
               '<a href="/education/">' + tx('nav.education', 'Education') + '</a>' +
               '<a href="/certifications/">' + tx('nav.certifications', 'Certifications') + '</a>' +
               '<a href="/blog/">' + tx('nav.blog', 'Blog') + '</a>' +
+              '<a href="/case-studies/on-page-technical-seo-ai-search/">SEO Case Study</a>' +
               '<a href="/cv/">' + tx('footer.resume', 'Resume') + '</a>' +
               '<a href="/freelancer-kosove/">' + tx('footer.freelancer', 'Freelancer in Kosovo') + '</a>' +
               '<a href="/license/">' + tx('footer.license', 'Image license') + '</a>' +
