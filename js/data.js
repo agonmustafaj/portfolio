@@ -592,8 +592,8 @@ const articles = [
   {
     id: 'case-001',
     title: 'On-page and technical SEO put a 117-day-old domain into Google AI Overview, ChatGPT Search, and Gemini',
-    slug: 'seo-new-domain-ai-search',
-    path: '/case-studies/seo-new-domain-ai-search/',
+    slug: 'on-page-technical-seo-ai-search',
+    path: '/case-studies/on-page-technical-seo-ai-search/',
     author: 'Agon Mustafaj',
     date: '2026-12-09',
     description: 'How a 117-day-old personal site reached Google AI Overview, ChatGPT Search, and Gemini with on-page and technical SEO only.',
@@ -728,10 +728,10 @@ const pageSEO = {
     description: 'SEO and web case studies from Agon Mustafaj: AI search visibility on a new domain, plus client project write-ups linked from the portfolio.',
     path: '/case-studies/'
   },
-  seoNewDomainAiSearch: {
-    title: 'AI Search SEO Case Study | Agon Mustafaj',
+  onPageTechnicalSeoAiSearch: {
+    title: '117-Day Domain SEO Case Study | Agon Mustafaj',
     description: 'Case study: on-page and technical SEO put a 117-day-old domain into Google AI Overview, ChatGPT Search, and Gemini without paid ads.',
-    path: '/case-studies/seo-new-domain-ai-search/'
+    path: '/case-studies/on-page-technical-seo-ai-search/'
   },
   services: {
     title: 'SEO and Websites for Businesses | Agon Mustafaj',
