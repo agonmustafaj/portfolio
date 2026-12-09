@@ -2948,7 +2948,12 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.6rem); line-height: 1.15; letter-spacing: 
 }
 
 .cs-figure {
-  margin: 1.75rem 0 2rem;
+  margin: 1.75rem 0 2.25rem;
+  padding: 0;
+}
+
+.cs-figure-frame {
+  margin: 0;
   padding: 0;
 }
 
@@ -2964,10 +2969,14 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.6rem); line-height: 1.15; letter-spacing: 
 }
 
 .cs-figure figcaption {
-  margin-top: 0.65rem;
-  font-size: 0.88rem;
-  line-height: 1.5;
-  color: var(--text-muted);
+  display: block;
+  margin-top: 0.85rem;
+  padding: 0.75rem 0.9rem;
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: var(--text-primary, #f5f7ff);
+  background: color-mix(in srgb, var(--bg-secondary, #101626) 88%, transparent);
+  border-left: 3px solid var(--accent-lime);
 }
 
 /* Mobile: fill the column (safe downscale), full-bleed figures, pan wide UI shots */
@@ -2995,7 +3004,8 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.6rem); line-height: 1.15; letter-spacing: 
     margin-right: 1rem;
   }
 
-  .cs-figure--pan {
+  /* Scroll the image only; caption stays fixed under the photo */
+  .cs-figure--pan .cs-figure-frame {
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
     overscroll-behavior-x: contain;
