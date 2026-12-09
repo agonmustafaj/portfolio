@@ -29,6 +29,11 @@ The site is available in English and Albanian (the language switch is on every p
 - [Resume](https://agonmustafaj.com/cv/): CV covering AgoDev, Novalab SEO Agency, studies and certificates
 - [Contact](https://agonmustafaj.com/contact/): email, phone, LinkedIn and Facebook
 
+## Case studies
+
+- [AI Search SEO Case Study](https://agonmustafaj.com/case-studies/seo-new-domain-ai-search/): on-page and technical SEO put a 117-day-old domain into Google AI Overview, ChatGPT Search, and Gemini
+- [Case studies index](https://agonmustafaj.com/case-studies/)
+
 ## Blog
 
 - [Your Website Is Indexed, But Is AI Recommending It?](https://agonmustafaj.com/blog/is-ai-recommending-your-website/)
