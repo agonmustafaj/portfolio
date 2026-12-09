@@ -2970,6 +2970,57 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.6rem); line-height: 1.15; letter-spacing: 
   color: var(--text-muted);
 }
 
+/* Mobile: fill the column (safe downscale), full-bleed figures, pan wide UI shots */
+@media (max-width: 720px) {
+  .case-study-article > .case-study-container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .cs-figure {
+    margin-left: -1rem;
+    margin-right: -1rem;
+  }
+
+  .cs-figure img {
+    width: 100%;
+    max-width: 100%;
+    margin-inline: 0;
+    border-left: none;
+    border-right: none;
+  }
+
+  .cs-figure figcaption {
+    margin-left: 1rem;
+    margin-right: 1rem;
+  }
+
+  .cs-figure--pan {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+    scrollbar-width: thin;
+  }
+
+  .cs-figure--pan img {
+    width: max(100%, 40rem);
+    max-width: none;
+  }
+
+  .cs-stat-grid {
+    gap: 0.65rem;
+  }
+
+  .cs-stat {
+    min-height: 4.75rem;
+    padding: 0.85rem 0.9rem;
+  }
+
+  .cs-stat-value {
+    font-size: clamp(1.25rem, 7vw, 1.65rem);
+  }
+}
+
 .cs-stat-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
