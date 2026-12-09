@@ -93,6 +93,13 @@ body.home-redesign *:focus-visible {
   border-bottom-color: var(--hr-border);
 }
 
+/* Solid bar over light screenshots / content pages (site-redesign) */
+body.site-redesign .hr-nav.is-scrolled {
+  background: var(--hr-bg);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
 .hr-nav-inner {
   height: 100%;
   display: flex;
