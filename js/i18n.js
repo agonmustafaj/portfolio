@@ -384,9 +384,9 @@
       'dyn.on-page-technical-seo-ai-search.desc': 'How a 117-day-old personal site reached Google AI Overview, ChatGPT Search, and Gemini with on-page and technical SEO only.',
       'dyn.on-page-technical-seo-ai-search.seoDesc': 'Case study: on-page and technical SEO put a 117-day-old domain into Google AI Overview, ChatGPT Search, and Gemini without paid ads.',
       'dyn.on-page-technical-seo-ai-search.short': 'On-page and technical SEO put a 117-day-old domain into AI Overview, ChatGPT, and Gemini.',
-      'dyn.on-page-technical-seo-ai-search.meta': 'By Agon Mustafaj · December 9, 2026 · 10 min read',
+      'dyn.on-page-technical-seo-ai-search.meta': 'By Agon Mustafaj · December 9, 2026 · 4 min read',
       'dyn.on-page-technical-seo-ai-search.crumb': 'AI Search SEO Case Study',
-      'dyn.on-page-technical-seo-ai-search.tldr': 'A 117-day-old personal domain was recommended by Google AI Overview, ChatGPT Search, and Gemini for a Kosovo freelancer query. The work was on-page and technical SEO, not paid ads or a link building campaign.',
+      'dyn.on-page-technical-seo-ai-search.tldr': 'A 117-day-old personal domain was recommended by Google AI Overview, ChatGPT Search, and Gemini for a Kosovo freelancer query. No paid promotion, no link building campaign, no purchased backlinks.',
       /* managed-post-i18n:en */
     }
   };
