@@ -122,9 +122,33 @@
   </url>
   <url>
     <loc>https://agonmustafaj.com/blog/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://agonmustafaj.com/case-studies/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://agonmustafaj.com/case-studies/on-page-technical-seo-ai-search/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://agonmustafaj.com/assets/images/case-study/google-ai-overview.webp</image:loc>
+      <image:title>Google AI Overview recommending Agon Mustafaj</image:title>
+      <image:caption>Google AI Overview, query: Find the best SEO and web development freelancers in Kosovo, Prishtina, 9 December 2026</image:caption>
+      <image:license>https://agonmustafaj.com/license/</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://agonmustafaj.com/assets/images/case-study/chatgpt-search.webp</image:loc>
+      <image:title>ChatGPT Search Best overall match for Agon Mustafaj</image:title>
+      <image:caption>ChatGPT Search, query: Find the best SEO and web development freelancers in Kosovo, Prishtina, 9 December 2026</image:caption>
+      <image:license>https://agonmustafaj.com/license/</image:license>
+    </image:image>
   </url>
   <!-- managed-post -->
   <url>
