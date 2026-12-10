@@ -162,8 +162,13 @@ function addMorePosts(html, slug, cards) {
 /* Shared Person / AgoDev / Novalab / WebSite entities ship in a second JSON-LD block so
    validator.schema.org lists them as top-level items (not only nested under WebPage).
    Page graphs keep @id references only; full entity definitions live in ENTITIES. */
-const ENTITY_SCRIPT = '<script type="application/ld+json" data-schema-entities>' +
-  JSON.stringify({ '@context': 'https://schema.org', '@graph': ENTITIES }) + '</script>';
+function entityScripts() {
+  return ENTITIES.map(entity =>
+    '<script type="application/ld+json" data-schema-entities>' +
+    JSON.stringify(Object.assign({ '@context': 'https://schema.org' }, entity)) +
+    '</script>'
+  ).join('\n');
+}
 
 function addSchemaEntities(html) {
   const ids = new Set(ENTITIES.map(e => e['@id']));
@@ -186,12 +191,13 @@ function addSchemaEntities(html) {
     hasPageLd = true;
     return '<script type="application/ld+json">' + JSON.stringify({ '@context': context, '@graph': graph }) + '</script>';
   });
+  const entities = entityScripts();
   if (!hasPageLd) {
-    out = out.replace('</head>', ENTITY_SCRIPT + '\n</head>');
+    out = out.replace('<head>', '<head>\n' + entities + '\n');
     return out;
   }
   if (!out.includes('data-schema-entities')) {
-    out = out.replace('</head>', ENTITY_SCRIPT + '\n</head>');
+    out = out.replace(/<script type="application\/ld\+json">/, entities + '\n<script type="application/ld+json">');
   }
   return out;
 }
