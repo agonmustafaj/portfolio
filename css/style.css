@@ -2937,7 +2937,8 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.6rem); line-height: 1.15; letter-spacing: 
 .admin-posts span { line-height: 1.4; }
 
 /* --- SEO / AI case study article --- */
-.case-study-article > .case-study-container {
+.case-study-article > .case-study-container,
+body.site-redesign .blog-post > .case-study-container {
   max-width: 1080px;
 }
 

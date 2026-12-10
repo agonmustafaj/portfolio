@@ -151,7 +151,7 @@ function addMorePosts(html, slug, cards) {
   }
   const section =
     '\n    <section class="section" style="padding-top:0" aria-labelledby="more-posts-heading">\n' +
-    '      <div class="container" style="max-width:760px">\n' +
+    '      <div class="container" style="max-width:1080px">\n' +
     '        <h2 id="more-posts-heading" data-i18n="blog.more" style="font-size:1.5rem;margin-bottom:1.25rem">More from the blog</h2>\n' +
     '        <div class="articles-grid">\n          ' + picks.join('\n          ') + '\n        </div>\n' +
     '      </div>\n' +
