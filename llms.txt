@@ -47,6 +47,7 @@ The site is available in English and Albanian (the language switch is on every p
 
 ## Optional
 
+- [Privacy](https://agonmustafaj.com/privacy/): how contact forms, analytics and cookies are handled on this site and AgoDev
 - [Image license](https://agonmustafaj.com/license/): terms for reusing images from this site
 - [Sitemap index](https://agonmustafaj.com/sitemap-index.xml) (lists portfolio and AgoDev host sitemaps)
 - [Portfolio sitemap](https://agonmustafaj.com/sitemap.xml)

@@ -298,6 +298,7 @@
                 '<a href="/case-studies/on-page-technical-seo-ai-search/">SEO Case Study</a>' +
                 '<a href="/contact/">Contact</a>' +
                 '<a href="/cv/">Resume</a>' +
+                '<a href="/privacy/">Privacy</a>' +
                 '<a href="/license/">License</a>' +
               '</nav>' +
             '</div>' +
@@ -349,6 +350,7 @@
               '<a href="/case-studies/on-page-technical-seo-ai-search/">SEO Case Study</a>' +
               '<a href="/cv/">' + tx('footer.resume', 'Resume') + '</a>' +
               '<a href="/freelancer-kosove/">' + tx('footer.freelancer', 'Freelancer in Kosovo') + '</a>' +
+              '<a href="/privacy/">' + tx('footer.privacy', 'Privacy') + '</a>' +
               '<a href="/license/">' + tx('footer.license', 'Image license') + '</a>' +
             '</div>' +
           '</div>' +
