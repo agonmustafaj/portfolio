@@ -2955,14 +2955,18 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.6rem); line-height: 1.15; letter-spacing: 
 .cs-figure-frame {
   margin: 0;
   padding: 0;
+  max-width: 100%;
+  overflow: visible;
 }
 
 .cs-figure img {
   display: block;
-  width: auto;
+  width: 100%;
   max-width: 100%;
   height: auto;
-  margin-inline: auto;
+  object-fit: contain;
+  object-position: center top;
+  margin-inline: 0;
   border: 1px solid var(--border-color);
   background: var(--bg-secondary);
   image-rendering: auto;
@@ -2979,7 +2983,7 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.6rem); line-height: 1.15; letter-spacing: 
   border-left: 3px solid var(--accent-lime);
 }
 
-/* Mobile: fill the column (safe downscale), full-bleed figures, pan wide UI shots */
+/* Mobile: scale proof shots to screen width (no horizontal scroll) */
 @media (max-width: 720px) {
   .case-study-article > .case-study-container {
     padding-left: 1rem;
@@ -2994,6 +2998,7 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.6rem); line-height: 1.15; letter-spacing: 
   .cs-figure img {
     width: 100%;
     max-width: 100%;
+    object-fit: contain;
     margin-inline: 0;
     border-left: none;
     border-right: none;
@@ -3002,19 +3007,6 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.6rem); line-height: 1.15; letter-spacing: 
   .cs-figure figcaption {
     margin-left: 1rem;
     margin-right: 1rem;
-  }
-
-  /* Scroll the image only; caption stays fixed under the photo */
-  .cs-figure--pan .cs-figure-frame {
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    overscroll-behavior-x: contain;
-    scrollbar-width: thin;
-  }
-
-  .cs-figure--pan img {
-    width: max(100%, 40rem);
-    max-width: none;
   }
 
   .cs-stat-grid {
