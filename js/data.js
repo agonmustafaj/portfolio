@@ -753,6 +753,26 @@ const pageSEO = {
     description: 'Hire an SEO freelancer in Kosovo for audits, ranking fixes and local search. Direct work with Agon Mustafaj in Prishtina.',
     path: '/seo-freelancer-kosovo/'
   },
+  technicalSeoConsultant: {
+    title: 'Technical SEO Consultant | Agon Mustafaj',
+    description: 'Hire a technical SEO consultant in Prishtina for crawlability, indexing, site architecture, and fixes you can verify in Search Console.',
+    path: '/technical-seo-consultant/'
+  },
+  aiSearchOptimization: {
+    title: 'AI Search Optimization Service | Agon',
+    description: 'AI search optimization for Google AI Overviews, ChatGPT Search, and Gemini: clear structure, citations, and technical foundations.',
+    path: '/ai-search-optimization/'
+  },
+  schemaMarkupService: {
+    title: 'Schema Markup Service | Agon Mustafaj',
+    description: 'JSON-LD schema markup service: structured data implementation and validation so search engines and AI systems understand your pages.',
+    path: '/schema-markup-service/'
+  },
+  coreWebVitals: {
+    title: 'Core Web Vitals Optimization | Agon',
+    description: 'Core Web Vitals optimization for LCP, INP, and CLS: faster images, leaner JavaScript, and measurable mobile performance.',
+    path: '/core-web-vitals-optimization/'
+  },
   contact: {
     title: 'Contact | Agon Mustafaj, SEO and Web Dev',
     description: 'Start an SEO or website project in Prishtina, Kosovo. Reach AgoDev by the form, email, phone, LinkedIn or Facebook and get a reply.',
