@@ -275,7 +275,7 @@
       '  <div id="site-header"></div>\n' +
       '  <main>\n' +
       '    <article class="blog-post">\n' +
-      '      <div class="container" style="max-width:760px">\n' +
+      '      <div class="container" >\n' +
       '        <nav class="breadcrumb" aria-label="Breadcrumb">\n' +
       '          <a href="/" data-i18n="ui.home">Home</a> / <a href="/blog/" data-i18n="ui.blog">Blog</a> / <span data-i18n="' + key + '.crumb">' + esc(post.crumb) + '</span>\n' +
       '        </nav>\n' +

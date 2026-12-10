@@ -126,10 +126,15 @@ body.site-redesign .page-header h1 {
   text-wrap: pretty;
 }
 
-body.site-redesign .page-header p,
-body.site-redesign .section-header p {
+body.site-redesign .page-header p {
   color: var(--hr-text-2);
   max-width: 54ch;
+  font-size: 1.05rem;
+}
+
+body.site-redesign .section-header p {
+  color: var(--hr-text-2);
+  max-width: none;
   font-size: 1.05rem;
 }
 
@@ -144,6 +149,21 @@ body.site-redesign .page-header .btn-group {
 body.site-redesign .container {
   width: min(100% - 2.5rem, var(--hr-container));
   margin-inline: auto;
+}
+
+/* Readable column width aligned with case study articles (1080px) */
+body.site-redesign main > header.page-header > .container,
+body.site-redesign main > .section > .container,
+body.site-redesign main > article.blog-post > .container,
+body.site-redesign main > article.case-study-article > .container {
+  max-width: 1080px;
+}
+
+/* Prose blocks share the same left/right edges as section headings */
+body.site-redesign main .section .blog-content {
+  max-width: none;
+  margin-inline: 0;
+  width: 100%;
 }
 
 body.site-redesign .section {
