@@ -80,7 +80,10 @@ module.exports = [
     email: 'agonmustafaj01@gmail.com',
     telephone: '+38349622017',
     sameAs: profiles,
-    mainEntityOfPage: { '@id': SITE + '/about/' }
+    mainEntityOfPage: {
+      '@type': 'ProfilePage',
+      '@id': SITE + '/about/'
+    }
   },
   {
     '@type': 'ImageObject',

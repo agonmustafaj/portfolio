@@ -1116,7 +1116,7 @@
       },
       email: profile.email,
       telephone: profile.telephone,
-      mainEntityOfPage: { '@id': SITE_URL + '/about/' }
+      mainEntityOfPage: { '@type': 'ProfilePage', '@id': SITE_URL + '/about/' }
     };
 
     if (profile.company) {
