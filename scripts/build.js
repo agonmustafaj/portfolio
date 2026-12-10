@@ -159,8 +159,12 @@ function addMorePosts(html, slug, cards) {
   return html.replace(/(<\/article>)(\s*<\/main>)/, '$1' + section + '$2');
 }
 
-/* Puts the shared Person / AgoDev / Novalab / WebSite entities into the page's JSON-LD.
-   Inline copies of those entities are reduced to @id references so each page has one definition. */
+/* Shared Person / AgoDev / Novalab / WebSite entities ship in a second JSON-LD block so
+   validator.schema.org lists them as top-level items (not only nested under WebPage).
+   Page graphs keep @id references only; full entity definitions live in ENTITIES. */
+const ENTITY_SCRIPT = '<script type="application/ld+json" data-schema-entities>' +
+  JSON.stringify({ '@context': 'https://schema.org', '@graph': ENTITIES }) + '</script>';
+
 function addSchemaEntities(html) {
   const ids = new Set(ENTITIES.map(e => e['@id']));
   const reduce = node => {
@@ -170,20 +174,26 @@ function addSchemaEntities(html) {
     for (const key of Object.keys(node)) node[key] = reduce(node[key]);
     return node;
   };
-  let injected = false;
-  const out = html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g, (match, json) => {
+  let hasPageLd = false;
+  let out = html.replace(/<script type="application\/ld\+json"(\s[^>]*)?>([\s\S]*?)<\/script>/g, (match, attrs, json) => {
+    if (attrs && /\bdata-schema-entities\b/.test(attrs)) return match;
     let data;
     try { data = JSON.parse(json); } catch (e) { return match; }
     const context = data['@context'] || 'https://schema.org';
     let graph = Array.isArray(data['@graph']) ? data['@graph'] : [data];
     graph = graph.map(node => { const copy = Object.assign({}, node); delete copy['@context']; return copy; });
     graph = graph.map(reduce).filter(node => !(Object.keys(node).length === 1 && ids.has(node['@id'])));
-    if (!injected) { graph = graph.concat(ENTITIES); injected = true; }
+    hasPageLd = true;
     return '<script type="application/ld+json">' + JSON.stringify({ '@context': context, '@graph': graph }) + '</script>';
   });
-  if (injected) return out;
-  return out.replace('</head>', '<script type="application/ld+json">' +
-    JSON.stringify({ '@context': 'https://schema.org', '@graph': ENTITIES }) + '</script>\n</head>');
+  if (!hasPageLd) {
+    out = out.replace('</head>', ENTITY_SCRIPT + '\n</head>');
+    return out;
+  }
+  if (!out.includes('data-schema-entities')) {
+    out = out.replace('</head>', ENTITY_SCRIPT + '\n</head>');
+  }
+  return out;
 }
 
 function compactHtml(html) {
