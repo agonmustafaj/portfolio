@@ -108,9 +108,10 @@ function createRenderer() {
   vm.runInContext(fs.readFileSync(path.join(ROOT, 'js/script.js'), 'utf8'), sandbox, { filename: 'script.js' });
   if (!onReady) throw new Error('script.js did not register a DOMContentLoaded handler');
 
-  return function render(page) {
+  return function render(page, pathname) {
     targets = {};
     body.dataset = { page };
+    sandbox.location = { pathname, search: '', hash: '' };
     onReady();
     return targets;
   };
@@ -245,7 +246,8 @@ async function main() {
     let html = fs.readFileSync(file, 'utf8');
     const page = (html.match(/<body[^>]*\bdata-page="([^"]+)"/) || [])[1];
     if (!page) continue;
-    html = fillContainers(html, render(page));
+    const pathname = '/' + path.relative(OUT, file).replace(/\\/g, '/').replace(/index\.html$/, '');
+    html = fillContainers(html, render(page, pathname));
     const postSlug = (path.relative(OUT, file).replace(/\\/g, '/').match(/^blog\/([a-z0-9-]+)\/index\.html$/) || [])[1];
     if (postSlug) html = addMorePosts(html, postSlug, cards);
     if (page !== 'admin') html = addSchemaEntities(html);
