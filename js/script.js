@@ -272,6 +272,13 @@
   }
 
   /* --- Footer --- */
+  /* The SEO case study page keeps its footer exactly as published, so the hub link is left off there. */
+  function caseStudiesFooterLink() {
+    var path = typeof location !== 'undefined' && location.pathname ? location.pathname : '';
+    if (path.replace(/index\.html$/, '') === '/case-studies/on-page-technical-seo-ai-search/') return '';
+    return '<a href="/case-studies/">' + tx('ui.caseStudies', 'Case Studies') + '</a>';
+  }
+
   function renderFooter() {
     const footer = document.getElementById('site-footer');
     if (!footer) return;
@@ -296,6 +303,7 @@
                 '<a href="https://agodev.agonmustafaj.com/service/">Services</a>' +
                 '<a href="/blog/">Blog</a>' +
                 '<a href="/case-studies/on-page-technical-seo-ai-search/">SEO Case Study</a>' +
+                caseStudiesFooterLink() +
                 '<a href="/contact/">Contact</a>' +
                 '<a href="/cv/">Resume</a>' +
                 '<a href="/privacy/">Privacy</a>' +
@@ -348,6 +356,7 @@
               '<a href="/certifications/">' + tx('nav.certifications', 'Certifications') + '</a>' +
               '<a href="/blog/">' + tx('nav.blog', 'Blog') + '</a>' +
               '<a href="/case-studies/on-page-technical-seo-ai-search/">SEO Case Study</a>' +
+              caseStudiesFooterLink() +
               '<a href="/cv/">' + tx('footer.resume', 'Resume') + '</a>' +
               '<a href="/freelancer-kosove/">' + tx('footer.freelancer', 'Freelancer in Kosovo') + '</a>' +
               '<a href="/privacy/">' + tx('footer.privacy', 'Privacy') + '</a>' +
