@@ -265,7 +265,8 @@ body.site-redesign .info-card {
   margin-bottom: 1rem;
 }
 
-body.site-redesign .info-card h3 {
+body.site-redesign .info-card h3,
+body.site-redesign .info-card h2 {
   font-size: 1.25rem;
   letter-spacing: -0.03em;
   margin: 0 0 0.35rem;

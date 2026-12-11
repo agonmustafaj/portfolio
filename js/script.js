@@ -1021,7 +1021,7 @@
             icon +
             (lockup ? '' : '<span class="cert-platform-name">' + brand.label + '</span>') +
           '</div>' +
-          '<h3>' + titleDisplay + '</h3>' +
+          '<h2>' + titleDisplay + '</h2>' +
           (metaParts.length ? '<p class="cert-meta">' + metaParts.join(' · ') + '</p>' : '') +
           '<div class="cert-actions">' + buttons.join('') + '</div>' +
         '</div>' +
