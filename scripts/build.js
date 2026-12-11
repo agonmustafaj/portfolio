@@ -138,7 +138,8 @@ function blogCards(blogIndexHtml) {
   let m;
   while ((m = re.exec(blogIndexHtml))) {
     const slug = (m[0].match(/href="\/blog\/([a-z0-9-]+)\/"/) || [])[1];
-    if (slug) cards.push({ slug, html: m[0].replace(/\n\s*/g, '\n            ') });
+    // Cards sit under the "More from the blog" h2 on posts, so they stay h3 there.
+    if (slug) cards.push({ slug, html: m[0].replace(/\n\s*/g, '\n            ').replace(/<(\/?)h2\b/g, '<$1h3') });
   }
   return cards;
 }
