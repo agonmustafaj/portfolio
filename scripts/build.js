@@ -172,6 +172,16 @@ function entityScripts() {
   ).join('\n');
 }
 
+/* Google requires ProfilePage.mainEntity to carry a name, and validators that read each
+   JSON-LD block on its own cannot follow the @id into the shared entities block. */
+function nameProfileMainEntity(node) {
+  const types = [].concat(node['@type'] || []);
+  const ref = node.mainEntity;
+  if (!types.includes('ProfilePage') || !ref || Object.keys(ref).length !== 1) return;
+  const entity = ENTITIES.find(e => e['@id'] === ref['@id']);
+  if (entity) node.mainEntity = { '@type': entity['@type'], '@id': entity['@id'], name: entity.name, url: entity.url };
+}
+
 function addSchemaEntities(html) {
   const ids = new Set(ENTITIES.map(e => e['@id']));
   const reduce = node => {
@@ -190,6 +200,7 @@ function addSchemaEntities(html) {
     let graph = Array.isArray(data['@graph']) ? data['@graph'] : [data];
     graph = graph.map(node => { const copy = Object.assign({}, node); delete copy['@context']; return copy; });
     graph = graph.map(reduce).filter(node => !(Object.keys(node).length === 1 && ids.has(node['@id'])));
+    graph.forEach(nameProfileMainEntity);
     hasPageLd = true;
     return '<script type="application/ld+json">' + JSON.stringify({ '@context': context, '@graph': graph }) + '</script>';
   });
