@@ -90,7 +90,7 @@
       'terminal.status': 'Taking projects...\nBuilding sites...\nShipping...',
       'cert.open': 'Open',
       'cert.view': 'View Certificate',
-      'cert.count': '21 Learning Credentials',
+      'cert.count': '22 Learning Credentials',
       'cv.contactFull': 'Contact me for the full CV',
       'cv.mailSubject': 'Request for full CV',
       'home.statement': 'I work as an SEO expert and web developer. AgoDev is where that work lives: search visibility, websites, and the projects I have shipped.',

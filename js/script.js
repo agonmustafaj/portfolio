@@ -938,7 +938,8 @@
       'HubSpot Academy': '/assets/icons/platforms/hubspot.svg',
       'BrightLocal': '/assets/icons/platforms/brightlocal.svg',
       'Science of Apps': '/assets/icons/platforms/scienceofapps.png',
-      'KWT Digital': '/assets/icons/platforms/kwtdigital.png'
+      'KWT Digital': '/assets/icons/platforms/kwtdigital.png',
+      'Surfer': '/assets/icons/platforms/surfer.svg'
     };
     const slugs = {
       'IBM': 'ibm',
@@ -954,7 +955,8 @@
       'HubSpot Academy': 'hubspot',
       'BrightLocal': 'brightlocal',
       'Science of Apps': 'scienceofapps',
-      'KWT Digital': 'kwtdigital'
+      'KWT Digital': 'kwtdigital',
+      'Surfer': 'surfer'
     };
     return {
       label: issuer,
