@@ -340,6 +340,19 @@ const projects = [
 
 const certifications = [
   {
+    id: 'cert-023',
+    platform: 'Surfer',
+    title: 'AI Search Optimization Masterclass',
+    issuer: 'Surfer',
+    date: '11 December 2026',
+    validUntil: '11 December 2028',
+    credentialId: 'bb7d3a89-8037-4242-a044-36f42912b17c',
+    score: '85% or higher',
+    pdf: '',
+    image: '/assets/certificates/previews/ai-search-optimization-masterclass-surfer.webp',
+    verificationUrl: 'https://credsverse.com/credentials/bb7d3a89-8037-4242-a044-36f42912b17c'
+  },
+  {
     id: 'cert-020',
     platform: 'KWT Digital',
     title: 'On-Page SEO Certification',
