@@ -49,6 +49,18 @@ const projects = [
     image640: '/assets/images/malaj-design-640.webp?v=20261205photos'
   },
   {
+    title: 'Barber Shop Flori',
+    slug: 'barber-shop-flori',
+    url: 'https://barber-shop-flori.vercel.app/',
+    description: 'Albanian landing page for Barber Shop Flori and Florent Pergjokaj, with services, studio photos, WhatsApp booking, Instagram and a Google Map.',
+    technologies: ['Next.js', 'React', 'Tailwind CSS', 'GSAP', 'Vercel'],
+    role: 'Web Developer',
+    featured: true,
+    number: '02',
+    image: '/assets/images/barber-shop-flori.webp?v=20261214flori',
+    image640: '/assets/images/barber-shop-flori-640.webp?v=20261214flori'
+  },
+  {
     title: 'Pulse',
     slug: 'pulse',
     url: 'https://pulse-bw6.pages.dev/',
@@ -56,7 +68,7 @@ const projects = [
     technologies: ['HTML', 'CSS', 'JavaScript', 'NASA APOD', 'Responsive Design'],
     role: 'Web Developer',
     featured: true,
-    number: '02',
+    number: '03',
     image: '/assets/images/pulse.webp?v=20261205photos',
     image640: '/assets/images/pulse-640.webp?v=20261205photos'
   },
@@ -68,7 +80,7 @@ const projects = [
     technologies: ['FastAPI', 'Three.js', 'GSAP', 'WebGL', 'JavaScript'],
     role: 'Web Developer',
     featured: true,
-    number: '03',
+    number: '04',
     image: '/assets/images/orbit.webp?v=20261205photos',
     image640: '/assets/images/orbit-640.webp?v=20261205photos'
   },
@@ -80,7 +92,7 @@ const projects = [
     technologies: ['React', 'Vite', 'CSS', 'Scroll Animation', 'Responsive Design'],
     role: 'Web Developer',
     featured: true,
-    number: '04',
+    number: '05',
     image: '/assets/images/roofman.webp?v=20261205photos',
     image640: '/assets/images/roofman-640.webp?v=20261205photos'
   },
@@ -92,7 +104,7 @@ const projects = [
     technologies: ['React', 'Vite', 'CSS', 'Math Content', 'Responsive Design'],
     role: 'Web Developer',
     featured: true,
-    number: '05',
+    number: '06',
     image: '/assets/images/mathematics-textbook.webp?v=20261205photos',
     image640: '/assets/images/mathematics-textbook-640.webp?v=20261205photos'
   },
@@ -104,7 +116,7 @@ const projects = [
     technologies: ['HTML', 'CSS', 'JavaScript', 'Web Development'],
     role: 'Web Developer',
     featured: true,
-    number: '06',
+    number: '07',
     image: '/assets/images/banese-per-ty.webp?v=20261205photos',
     image640: '/assets/images/banese-per-ty-640.webp?v=20261205photos'
   },
@@ -116,7 +128,7 @@ const projects = [
     technologies: ['HTML', 'CSS', 'JavaScript', 'Web Development', 'Responsive Design'],
     role: 'Web Developer',
     featured: true,
-    number: '07',
+    number: '08',
     image: '/assets/images/hoxha-handwerk.webp?v=20261205photos',
     image640: '/assets/images/hoxha-handwerk-640.webp?v=20261205photos'
   },
@@ -128,7 +140,7 @@ const projects = [
     technologies: ['HTML', 'CSS', 'JavaScript', 'Bootstrap', 'React', 'Responsive Design'],
     role: 'Web Developer, in collaboration with Drin Kozhani',
     featured: true,
-    number: '08',
+    number: '09',
     image: '/assets/images/visit-albania.webp?v=20261205photos',
     image640: '/assets/images/visit-albania-640.webp?v=20261205photos'
   }

@@ -186,6 +186,28 @@ const projects = [
     image: '/assets/images/malaj-design.webp?v=20261205photos'
   },
 {
+    id: 'proj-009',
+    title: 'Barber Shop Flori',
+    slug: 'barber-shop-flori',
+    url: 'https://barber-shop-flori.vercel.app/',
+    description: 'Albanian landing page for Barber Shop Flori and Florent Pergjokaj, with services, studio photos, WhatsApp booking, Instagram and a Google Map.',
+    technologies: ['Next.js', 'React', 'Tailwind CSS', 'GSAP', 'Vercel'],
+    features: [
+      'Albanian single-page layout',
+      'Studio introduction for Florent Pergjokaj',
+      'Four services with price on request',
+      'Craft and gallery sections',
+      'Studio photographs',
+      'WhatsApp booking that does not confirm automatically',
+      'Google Maps link and map',
+      'Instagram and phone contact'
+    ],
+    role: 'Web Developer',
+    featured: true,
+    number: '02',
+    image: '/assets/images/barber-shop-flori.webp?v=20261214flori'
+  },
+{
     id: 'proj-007',
     title: 'Pulse',
     slug: 'pulse',
@@ -203,7 +225,7 @@ const projects = [
     ],
     role: 'Web Developer',
     featured: true,
-    number: '02',
+    number: '03',
     image: '/assets/images/pulse.webp?v=20261205photos'
   },
 {
@@ -224,7 +246,7 @@ const projects = [
     ],
     role: 'Web Developer',
     featured: true,
-    number: '03',
+    number: '04',
     image: '/assets/images/orbit.webp?v=20261205photos'
   },
 {
@@ -244,7 +266,7 @@ const projects = [
     ],
     role: 'Web Developer',
     featured: true,
-    number: '04',
+    number: '05',
     image: '/assets/images/roofman.webp?v=20261205photos'
   },
 {
@@ -264,7 +286,7 @@ const projects = [
     ],
     role: 'Web Developer',
     featured: true,
-    number: '05',
+    number: '06',
     image: '/assets/images/mathematics-textbook.webp?v=20261205photos'
   },
 {
@@ -285,7 +307,7 @@ const projects = [
     ],
     role: 'Web Developer',
     featured: true,
-    number: '06',
+    number: '07',
     image: '/assets/images/banese-per-ty.webp?v=20261205photos'
   },
 {
@@ -310,7 +332,7 @@ const projects = [
     ],
     role: 'Web Developer',
     featured: true,
-    number: '07',
+    number: '08',
     image: '/assets/images/hoxha-handwerk.webp?v=20261205photos'
   },
 {
@@ -333,7 +355,7 @@ const projects = [
     ],
     role: 'Web Developer, in collaboration with Drin Kozhani',
     featured: true,
-    number: '08',
+    number: '09',
     image: '/assets/images/visit-albania.webp?v=20261205photos'
   }
 ]

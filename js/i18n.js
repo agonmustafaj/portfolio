@@ -185,6 +185,7 @@
       'projects.hoxha-handwerk': 'A multilingual website for a craft and trade business, built to present the work and make it easy for customers to get in touch.',
       'projects.visit-albania': 'A multilingual tourism website for Albania, built together with Drin Kozhani, covering destinations, activities, food and culture, and events in five languages.',
       'projects.malaj-design': 'The portfolio website of graphic designer Andi Malaj. Web design by Andi, development, performance and SEO by me, built with Next.js and Tailwind CSS.',
+      'projects.barber-shop-flori': 'Albanian landing page for Barber Shop Flori and Florent Pergjokaj, with services, studio photos, WhatsApp booking, Instagram and a Google Map.',
       'projects.pulse': 'The cosmos in motion: NASA Astronomy Picture of the Day browsing, planets in orbit, and a cinematic window into deep space.',
       'projects.orbit': 'An immersive digital experience where ideas, experiments, and craft share one orbit, with interactive 3D playgrounds and cinematic motion.',
       'skill.HTML': 'Semantic markup for accessible, SEO-friendly web pages.',
