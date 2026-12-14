@@ -34,7 +34,7 @@ const profile = {
   startupbase: 'https://startupbase.io/@agonmustafaj',
   instagram: 'https://www.instagram.com/agonmustafaj_/',
   youtube: '',
-  email: 'agonmustafaj01@gmail.com',
+  email: 'contact@agonmustafaj.com',
   phone: '+383 49 622 017',
   telephone: '+38349622017',
   knowsAbout: [

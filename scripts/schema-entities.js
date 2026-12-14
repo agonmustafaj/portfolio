@@ -77,7 +77,7 @@ module.exports = [
       geo
     },
     workLocation: { '@type': 'Country', name: 'Kosovo', alternateName: 'Kosovë' },
-    email: 'agonmustafaj01@gmail.com',
+    email: 'contact@agonmustafaj.com',
     telephone: '+38349622017',
     sameAs: profiles,
     mainEntityOfPage: {
@@ -121,14 +121,14 @@ module.exports = [
       geo
     },
     foundingLocation: { '@type': 'Place', name: 'Prishtinë, Kosovo' },
-    email: 'agonmustafaj01@gmail.com',
+    email: 'contact@agonmustafaj.com',
     telephone: '+38349622017',
     sameAs: profiles,
     contactPoint: [
       {
         '@type': 'ContactPoint',
         contactType: 'sales',
-        email: 'agonmustafaj01@gmail.com',
+        email: 'contact@agonmustafaj.com',
         telephone: '+38349622017',
         availableLanguage: ['sq', 'en'],
         areaServed: ['XK', 'AL']
