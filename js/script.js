@@ -10,8 +10,8 @@
   if (document.head && !window.__agonGaEvents && !document.querySelector('script[src*="analytics-events.js"]')) {
     var gaEvents = document.createElement('script');
     gaEvents.src = location.hostname === 'agodev.agonmustafaj.com'
-      ? 'https://agonmustafaj.com/js/analytics-events.js?v=20261217ga'
-      : '/js/analytics-events.js?v=20261217ga';
+      ? 'https://agonmustafaj.com/js/analytics-events.js?v=20261217gl'
+      : '/js/analytics-events.js?v=20261217gl';
     gaEvents.defer = true;
     document.head.appendChild(gaEvents);
   }

@@ -297,7 +297,7 @@
       '  <script src="/js/data.js?v=20261022b"></script>\n' +
       '  <script src="/js/i18n.js?v=20261022b"></script>\n' +
       '  <script src="/js/script.js?v=20261022b"></script>\n' +
-      '  <script src="/js/analytics-events.js?v=20261217ga"></script>\n' +
+      '  <script src="/js/analytics-events.js?v=20261217gl"></script>\n' +
       '</body>\n' +
       '</html>\n';
   }

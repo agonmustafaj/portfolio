@@ -1,7 +1,9 @@
 /* GA4 events for agonmustafaj.com and agodev.agonmustafaj.com.
    Page views still come from the existing gtag config. This file records
    contact clicks, outbound clicks, a successful contact form, and 90% scroll.
-   No consent banner exists, so events follow the same load path as page views. */
+   No consent banner exists, so events follow the same load path as page views.
+   After GA consumes cross-domain linker params (_gl and related), strip them
+   from the address bar with history.replaceState so measurement still works. */
 (function () {
   'use strict';
 
@@ -9,6 +11,7 @@
   window.__agonGaEvents = true;
 
   var MEASUREMENT_ID = 'G-M50ZWX5KMQ';
+  var LINKER_PARAMS = ['_gl', '_ga', '_gac', '_gid'];
   var OWN_HOSTS = {
     'agonmustafaj.com': true,
     'www.agonmustafaj.com': true,
@@ -22,6 +25,67 @@
     }
     if (typeof window.loadGtag === 'function') window.loadGtag();
   }
+
+  function hasLinkerParams() {
+    try {
+      var params = new URLSearchParams(location.search);
+      for (var i = 0; i < LINKER_PARAMS.length; i++) {
+        if (params.has(LINKER_PARAMS[i])) return true;
+      }
+    } catch (err) {}
+    return false;
+  }
+
+  function stripLinkerParams() {
+    if (!hasLinkerParams()) return;
+    try {
+      var url = new URL(location.href);
+      var changed = false;
+      for (var i = 0; i < LINKER_PARAMS.length; i++) {
+        if (url.searchParams.has(LINKER_PARAMS[i])) {
+          url.searchParams.delete(LINKER_PARAMS[i]);
+          changed = true;
+        }
+      }
+      if (!changed) return;
+      history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+    } catch (err) {}
+  }
+
+  /* Wait until gtag has had a chance to read _gl, then clean the visible URL.
+     On the portfolio homepage loadGtag is deferred; do not force it early. */
+  function cleanLinkerUrlAfterGtag() {
+    if (!hasLinkerParams()) return;
+
+    var done = false;
+    function finish() {
+      if (done) return;
+      done = true;
+      stripLinkerParams();
+    }
+
+    function scheduleAfterReady() {
+      if (typeof window.gtag === 'function') {
+        try {
+          window.gtag('get', MEASUREMENT_ID, 'client_id', finish);
+        } catch (err) {}
+      }
+      setTimeout(finish, 2000);
+    }
+
+    if (typeof window.loadGtag === 'function' && !window.__gtagLoaded) {
+      var originalLoadGtag = window.loadGtag;
+      window.loadGtag = function () {
+        originalLoadGtag.apply(this, arguments);
+        setTimeout(scheduleAfterReady, 0);
+      };
+      return;
+    }
+
+    scheduleAfterReady();
+  }
+
+  cleanLinkerUrlAfterGtag();
 
   function send(name, params) {
     ensureGtag();
