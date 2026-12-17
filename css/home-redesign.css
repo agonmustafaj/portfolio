@@ -64,18 +64,6 @@ body.home-redesign *:focus-visible {
   margin-inline: auto;
 }
 
-.hr-progress {
-  position: fixed;
-  top: 0;
-  left: 0;
-  height: 2px;
-  width: 0;
-  z-index: 1000;
-  background: var(--hr-gradient);
-  transform-origin: left;
-  pointer-events: none;
-}
-
 /* ---------- Nav ---------- */
 .hr-nav {
   position: fixed;

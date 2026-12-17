@@ -182,7 +182,6 @@
       var logoAria = onAgodevHost() ? 'AgoDev Home' : 'Agon Mustafaj Home';
 
       header.innerHTML =
-        '<div id="hr-progress" class="hr-progress" aria-hidden="true"></div>' +
         '<header id="hr-nav" class="hr-nav">' +
           '<div class="hr-container hr-nav-inner">' +
             '<a href="' + logoHref + '" class="hr-nav-logo" aria-label="' + logoAria + '">' +
@@ -273,16 +272,10 @@
     var nav = document.getElementById('hr-nav');
     var hamburger = document.getElementById('hr-hamburger');
     var mobile = document.getElementById('hr-mobile-menu');
-    var bar = document.getElementById('hr-progress');
     if (typeof window.addEventListener !== 'function') return;
 
     function onScroll() {
       if (nav) nav.classList.toggle('is-scrolled', window.scrollY > 40);
-      if (bar) {
-        var doc = document.documentElement;
-        var max = doc.scrollHeight - window.innerHeight;
-        bar.style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + '%';
-      }
     }
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
