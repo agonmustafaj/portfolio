@@ -628,7 +628,7 @@ const articles = [
     id: 'case-001',
     title: 'On-page and technical SEO put a 117-day-old domain into Google AI Overview, ChatGPT Search, and Gemini',
     slug: 'on-page-technical-seo-ai-search',
-    path: '/case-studies/on-page-technical-seo-ai-search/',
+    path: 'https://agodev.agonmustafaj.com/case-studies/on-page-technical-seo-ai-search/',
     author: 'Agon Mustafaj',
     date: '2026-12-09',
     description: 'How a 117-day-old personal site reached Google AI Overview, ChatGPT Search, and Gemini with on-page and technical SEO only.',
@@ -761,12 +761,12 @@ const pageSEO = {
   caseStudies: {
     title: 'Case Studies | Agon Mustafaj SEO and Web',
     description: 'SEO and web case studies from Agon Mustafaj: AI search visibility on a new domain, plus client project write-ups linked from the portfolio.',
-    path: '/case-studies/'
+    path: 'https://agodev.agonmustafaj.com/case-studies/'
   },
   onPageTechnicalSeoAiSearch: {
     title: '117-Day Domain SEO Case Study | Agon Mustafaj',
     description: 'Case study: on-page and technical SEO put a 117-day-old domain into Google AI Overview, ChatGPT Search, and Gemini without paid ads.',
-    path: '/case-studies/on-page-technical-seo-ai-search/'
+    path: 'https://agodev.agonmustafaj.com/case-studies/on-page-technical-seo-ai-search/'
   },
   services: {
     title: 'SEO and Websites for Businesses | Agon Mustafaj',
@@ -776,37 +776,37 @@ const pageSEO = {
   freelancer: {
     title: 'SEO Freelancer in Kosovo | Agon Mustafaj',
     description: 'SEO freelancer in Kosovo for technical SEO, on-page work and local search. Based in Prishtina, serving businesses nationwide.',
-    path: '/freelancer-kosove/'
+    path: 'https://agodev.agonmustafaj.com/freelancer-kosove/'
   },
   improve: {
     title: 'SEO Audit & Fixes Service | Agon Mustafaj',
     description: 'Paid SEO audit and fixes for your site: indexing, speed, titles, structure, and Search Console tracking by a Kosovo specialist.',
-    path: '/improve-seo/'
+    path: 'https://agodev.agonmustafaj.com/improve-seo/'
   },
   seoKosovo: {
     title: 'SEO Freelancer Kosovo | Hire in Prishtina',
     description: 'Hire an SEO freelancer in Kosovo for audits, ranking fixes and local search. Direct work with Agon Mustafaj in Prishtina.',
-    path: '/seo-freelancer-kosovo/'
+    path: 'https://agodev.agonmustafaj.com/seo-freelancer-kosovo/'
   },
   technicalSeoConsultant: {
     title: 'Technical SEO Consultant | Agon Mustafaj',
     description: 'Hire a technical SEO consultant in Prishtina for crawlability, indexing, site architecture, and fixes you can verify in Search Console.',
-    path: '/technical-seo-consultant/'
+    path: 'https://agodev.agonmustafaj.com/technical-seo-consultant/'
   },
   aiSearchOptimization: {
     title: 'AI Search Optimization Service | Agon',
     description: 'AI search optimization for Google AI Overviews, ChatGPT Search, and Gemini: clear structure, citations, and technical foundations.',
-    path: '/ai-search-optimization/'
+    path: 'https://agodev.agonmustafaj.com/ai-search-optimization/'
   },
   schemaMarkupService: {
     title: 'Schema Markup Service | Agon Mustafaj',
     description: 'JSON-LD schema markup service: structured data implementation and validation so search engines and AI systems understand your pages.',
-    path: '/schema-markup-service/'
+    path: 'https://agodev.agonmustafaj.com/schema-markup-service/'
   },
   coreWebVitals: {
     title: 'Core Web Vitals Optimization | Agon',
     description: 'Core Web Vitals optimization for LCP, INP, and CLS: faster images, leaner JavaScript, and measurable mobile performance.',
-    path: '/core-web-vitals-optimization/'
+    path: 'https://agodev.agonmustafaj.com/core-web-vitals-optimization/'
   },
   contact: {
     title: 'Contact | Agon Mustafaj, SEO and Web Dev',

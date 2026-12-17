@@ -8,16 +8,17 @@ The site is available in English and Albanian (the language switch is on every p
 
 - [AgoDev](https://agodev.agonmustafaj.com/): SEO services and web development, the build process, and client projects already live
 - [Services](https://agodev.agonmustafaj.com/service/): technical SEO, on-page SEO and business websites in HTML, CSS and JavaScript
-- [Improve your SEO](https://agonmustafaj.com/improve-seo/): paid SEO audit and fixes for existing websites, with indexing, speed, on-page work and reporting
-- [SEO freelancer Kosovo](https://agonmustafaj.com/seo-freelancer-kosovo/): hire an SEO freelancer in Kosovo for audits, ranking fixes and local search
-- [Freelancer in Kosovo](https://agonmustafaj.com/freelancer-kosove/): SEO freelancer and websites for businesses across Kosovo
-- [Projects](https://agodev.agonmustafaj.com/#projects): overview of the websites built, each with a case study
-- [Malaj Design case study](https://agonmustafaj.com/projects/malaj-design/): designer portfolio built in Next.js, React and Tailwind CSS
-- [Roofman case study](https://agonmustafaj.com/projects/roofman/): scroll-driven roof restoration product demo
-- [Mathematics Textbook case study](https://agonmustafaj.com/projects/mathematics-textbook/): digital textbook for integration with worked examples
-- [Banesë për Ty case study](https://agonmustafaj.com/projects/banese-per-ty/): rental platform with listings, digital contracts and payment verification
-- [Hoxha Handwerk case study](https://agonmustafaj.com/projects/hoxha-handwerk/): multilingual website for a craft and trade business
-- [VisitAlbania case study](https://agonmustafaj.com/projects/visit-albania/): tourism website in five languages, built with Drin Kozhani
+- [Improve your SEO](https://agodev.agonmustafaj.com/improve-seo/): paid SEO audit and fixes for existing websites, with indexing, speed, on-page work and reporting
+- [SEO freelancer Kosovo](https://agodev.agonmustafaj.com/seo-freelancer-kosovo/): hire an SEO freelancer in Kosovo for audits, ranking fixes and local search
+- [Freelancer in Kosovo](https://agodev.agonmustafaj.com/freelancer-kosove/): SEO freelancer and websites for businesses across Kosovo
+- [Projects](https://agodev.agonmustafaj.com/projects/): overview of the websites built, each with a case study
+- [Malaj Design case study](https://agodev.agonmustafaj.com/projects/malaj-design/): designer portfolio built in Next.js, React and Tailwind CSS
+- [Roofman case study](https://agodev.agonmustafaj.com/projects/roofman/): scroll-driven roof restoration product demo
+- [Mathematics Textbook case study](https://agodev.agonmustafaj.com/projects/mathematics-textbook/): digital textbook for integration with worked examples
+- [Banesë për Ty case study](https://agodev.agonmustafaj.com/projects/banese-per-ty/): rental platform with listings, digital contracts and payment verification
+- [Hoxha Handwerk case study](https://agodev.agonmustafaj.com/projects/hoxha-handwerk/): multilingual website for a craft and trade business
+- [VisitAlbania case study](https://agodev.agonmustafaj.com/projects/visit-albania/): tourism website in five languages, built with Drin Kozhani
+- [AgoDev contact](https://agodev.agonmustafaj.com/contact/): project brief form for SEO and website work
 
 ## About
 
@@ -31,8 +32,8 @@ The site is available in English and Albanian (the language switch is on every p
 
 ## Case studies
 
-- [117-Day Domain SEO Case Study](https://agonmustafaj.com/case-studies/on-page-technical-seo-ai-search/): on-page and technical SEO put a 117-day-old domain into Google AI Overview, ChatGPT Search, and Gemini
-- [Case studies index](https://agonmustafaj.com/case-studies/)
+- [117-Day Domain SEO Case Study](https://agodev.agonmustafaj.com/case-studies/on-page-technical-seo-ai-search/): on-page and technical SEO put a 117-day-old domain into Google AI Overview, ChatGPT Search, and Gemini
+- [Case studies index](https://agodev.agonmustafaj.com/case-studies/)
 
 ## Blog
 
