@@ -127,19 +127,6 @@
     setActive();
   }
 
-  function initProgress() {
-    var bar = document.getElementById('hr-progress');
-    if (!bar) return;
-    function update() {
-      var doc = document.documentElement;
-      var max = doc.scrollHeight - window.innerHeight;
-      var p = max > 0 ? (window.scrollY / max) * 100 : 0;
-      bar.style.width = p + '%';
-    }
-    window.addEventListener('scroll', update, { passive: true });
-    update();
-  }
-
   function initReveal() {
     var nodes = document.querySelectorAll('.hr-reveal');
     if (!nodes.length) return;
@@ -301,7 +288,6 @@
     renderCerts();
     renderExperience();
     initNav();
-    initProgress();
     initReveal();
     initBackTop();
   });
