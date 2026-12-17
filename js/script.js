@@ -129,7 +129,8 @@
     { label: 'Home', href: AGODEV_ORIGIN + '/', page: 'home' },
     { label: 'Projects', href: AGODEV_ORIGIN + '/projects/', page: 'projects' },
     { label: 'Case Studies', href: AGODEV_ORIGIN + '/case-studies/', page: 'case-studies' },
-    { label: 'Services', href: AGODEV_ORIGIN + '/service/', page: 'services' }
+    { label: 'Services', href: AGODEV_ORIGIN + '/service/', page: 'services' },
+    { label: 'Agon Mustafaj', href: PROFILE_ORIGIN + '/', page: 'profile-home' }
   ];
 
   function isRedesignPage() {
@@ -364,6 +365,7 @@
           '<a href="' + agodevHref('/projects/') + '">Projects</a>' +
           '<a href="' + agodevHref('/case-studies/') + '">Case Studies</a>' +
           '<a href="' + agodevHref('/service/') + '">Services</a>' +
+          '<a href="' + PROFILE_ORIGIN + '/">Agon Mustafaj</a>' +
           '<a href="' + agodevHref('/contact/') + '">Contact</a>'
         )
         : (
