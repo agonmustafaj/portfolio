@@ -53,7 +53,9 @@
   }
 
   /* Wait until gtag has had a chance to read _gl, then clean the visible URL.
-     On the portfolio homepage loadGtag is deferred; do not force it early. */
+     On the portfolio homepage loadGtag is deferred; do not force it early.
+     Prefer gtag onload + get(); fall back quickly so the address bar does not
+     linger with linker junk. */
   function cleanLinkerUrlAfterGtag() {
     if (!hasLinkerParams()) return;
 
@@ -70,19 +72,47 @@
           window.gtag('get', MEASUREMENT_ID, 'client_id', finish);
         } catch (err) {}
       }
-      setTimeout(finish, 2000);
+      /* Short retries: by deferred-script time, head gtag has usually consumed _gl. */
+      setTimeout(finish, 250);
+      setTimeout(finish, 800);
+    }
+
+    function watchGtagScriptThenClean() {
+      var nodes = document.querySelectorAll('script[src*="googletagmanager.com/gtag/js"]');
+      var script = nodes.length ? nodes[nodes.length - 1] : null;
+      if (!script) {
+        scheduleAfterReady();
+        return;
+      }
+      if (script.getAttribute('data-agon-gl-clean') === '1') {
+        scheduleAfterReady();
+        return;
+      }
+      script.setAttribute('data-agon-gl-clean', '1');
+      var armed = false;
+      function arm() {
+        if (armed) return;
+        armed = true;
+        setTimeout(scheduleAfterReady, 50);
+      }
+      script.addEventListener('load', arm);
+      script.addEventListener('error', finish);
+      if (script.getAttribute('data-loaded') === 'true' || !script.async) arm();
+      /* If the tag was already cached/complete, load may have fired. */
+      if (script.readyState === 'complete' || script.readyState === 'loaded') arm();
+      setTimeout(arm, 100);
     }
 
     if (typeof window.loadGtag === 'function' && !window.__gtagLoaded) {
       var originalLoadGtag = window.loadGtag;
       window.loadGtag = function () {
         originalLoadGtag.apply(this, arguments);
-        setTimeout(scheduleAfterReady, 0);
+        setTimeout(watchGtagScriptThenClean, 0);
       };
       return;
     }
 
-    scheduleAfterReady();
+    watchGtagScriptThenClean();
   }
 
   cleanLinkerUrlAfterGtag();
