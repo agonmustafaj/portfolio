@@ -99,7 +99,11 @@
   }
 
   function contactHref() {
-    return onAgodevHost() ? '/contact/' : '/contact/';
+    return '/contact/';
+  }
+
+  function homeHref() {
+    return onAgodevHost() ? '/' : profileHref('/');
   }
 
   /* Redesign chrome. Profile pages stay on the profile host; work stays on AgoDev. */
@@ -114,11 +118,37 @@
     { label: 'Blog', href: '/blog/', page: 'blog' }
   ];
 
+  var agodevNavLinks = [
+    { label: 'Home', href: '/', page: 'home' },
+    { label: 'Projects', href: '/projects/', page: 'projects' },
+    { label: 'Case Studies', href: '/case-studies/', page: 'case-studies' },
+    { label: 'Services', href: '/service/', page: 'services' }
+  ];
+
   function isRedesignPage() {
     return document.body.classList.contains('site-redesign') || document.body.classList.contains('home-redesign');
   }
 
+  function isAgencyServicePage(activePage) {
+    return activePage === 'agodev-service' ||
+      activePage === 'services' ||
+      activePage === 'improve' ||
+      activePage === 'seo-kosovo' ||
+      activePage === 'technicalSeoConsultant' ||
+      activePage === 'aiSearchOptimization' ||
+      activePage === 'schemaMarkupService' ||
+      activePage === 'coreWebVitals' ||
+      activePage === 'freelancer';
+  }
+
   function navPageActive(linkPage, activePage) {
+    if (onAgodevHost()) {
+      if (linkPage === 'home' && (activePage === 'home' || activePage === 'agodev')) return true;
+      if (linkPage === 'projects' && activePage === 'projects') return true;
+      if (linkPage === 'case-studies' && activePage === 'case-studies') return true;
+      if (linkPage === 'services' && isAgencyServicePage(activePage)) return true;
+      return linkPage === activePage;
+    }
     if (linkPage === activePage) return true;
     if (activePage === 'services' && linkPage === 'skills') return true;
     if ((activePage === 'improve' || activePage === 'seo-kosovo') && linkPage === 'skills') return true;
@@ -131,18 +161,23 @@
     if (!header) return;
 
     if (isRedesignPage()) {
-      const links = redesignNavLinks.map(function (link) {
+      var navSource = onAgodevHost() ? agodevNavLinks : redesignNavLinks;
+      const links = navSource.map(function (link) {
         var active = navPageActive(link.page, activePage);
-        var href = link.page === 'agodev' ? link.href : profileHref(link.href);
+        var href = onAgodevHost()
+          ? link.href
+          : (link.page === 'agodev' ? link.href : profileHref(link.href));
         return '<a href="' + href + '"' + (active ? ' class="is-active" aria-current="page"' : '') + '>' + link.label + '</a>';
       }).join('');
       var langSwitch = typeof I18N !== 'undefined' ? I18N.langSwitcherMarkup() : '';
+      var logoHref = homeHref();
+      var logoAria = onAgodevHost() ? 'AgoDev Home' : 'Agon Mustafaj Home';
 
       header.innerHTML =
         '<div id="hr-progress" class="hr-progress" aria-hidden="true"></div>' +
         '<header id="hr-nav" class="hr-nav">' +
           '<div class="hr-container hr-nav-inner">' +
-            '<a href="' + profileHref('/') + '" class="hr-nav-logo" aria-label="Agon Mustafaj Home">' +
+            '<a href="' + logoHref + '" class="hr-nav-logo" aria-label="' + logoAria + '">' +
               '<img src="' + assetHref('/assets/images/logo-nav-dark-168.png') + '" srcset="' + assetHref('/assets/images/logo-nav-dark-168.png') + ' 166w, ' + assetHref('/assets/images/logo-nav-dark-336.png') + ' 333w, ' + assetHref('/assets/images/logo-nav-dark-536.png') + ' 536w" sizes="(max-width: 1099px) min(168px, 46vw), 168px" alt="Agon Mustafaj" width="168" height="36" decoding="async">' +
             '</a>' +
             '<nav class="hr-nav-links" aria-label="Main navigation">' + links + '</nav>' +
@@ -316,30 +351,42 @@
     if (!footer) return;
 
     if (isRedesignPage()) {
+      var footerNav = onAgodevHost()
+        ? (
+          '<a href="/">Home</a>' +
+          '<a href="/projects/">Projects</a>' +
+          '<a href="/case-studies/">Case Studies</a>' +
+          '<a href="/service/">Services</a>' +
+          '<a href="/contact/">Contact</a>'
+        )
+        : (
+          '<a href="' + profileHref('/about/') + '">About</a>' +
+          '<a href="' + profileHref('/skills/') + '">Expertise</a>' +
+          '<a href="https://agodev.agonmustafaj.com/projects/">Projects</a>' +
+          '<a href="' + profileHref('/experience/') + '">Experience</a>' +
+          '<a href="' + profileHref('/education/') + '">Education</a>' +
+          '<a href="' + profileHref('/certifications/') + '">Certifications</a>' +
+          '<a href="https://agodev.agonmustafaj.com/">AgoDev</a>' +
+          '<a href="https://agodev.agonmustafaj.com/service/">Services</a>' +
+          '<a href="' + profileHref('/blog/') + '">Blog</a>' +
+          '<a href="https://agodev.agonmustafaj.com/case-studies/on-page-technical-seo-ai-search/">SEO Case Study</a>' +
+          caseStudiesFooterLink() +
+          '<a href="' + contactHref() + '">Contact</a>' +
+          '<a href="' + profileHref('/cv/') + '">Resume</a>' +
+          '<a href="' + profileHref('/privacy/') + '">Privacy</a>' +
+          '<a href="' + profileHref('/license/') + '">License</a>'
+        );
+
       footer.innerHTML =
         '<footer class="hr-footer">' +
           '<div class="hr-container">' +
             '<div class="hr-footer-top">' +
               '<div class="hr-footer-brand">' +
-                '<a href="' + profileHref('/') + '" class="hr-wordmark">AGON<span>.</span></a>' +
+                '<a href="' + homeHref() + '" class="hr-wordmark">AGON<span>.</span></a>' +
                 '<p>SEO Expert and Web Developer. Search visibility and websites through AgoDev.</p>' +
               '</div>' +
               '<nav class="hr-footer-nav" aria-label="Footer">' +
-                '<a href="' + profileHref('/about/') + '">About</a>' +
-                '<a href="' + profileHref('/skills/') + '">Expertise</a>' +
-                '<a href="https://agodev.agonmustafaj.com/projects/">Projects</a>' +
-                '<a href="' + profileHref('/experience/') + '">Experience</a>' +
-                '<a href="' + profileHref('/education/') + '">Education</a>' +
-                '<a href="' + profileHref('/certifications/') + '">Certifications</a>' +
-                '<a href="https://agodev.agonmustafaj.com/">AgoDev</a>' +
-                '<a href="https://agodev.agonmustafaj.com/service/">Services</a>' +
-                '<a href="' + profileHref('/blog/') + '">Blog</a>' +
-                '<a href="https://agodev.agonmustafaj.com/case-studies/on-page-technical-seo-ai-search/">SEO Case Study</a>' +
-                caseStudiesFooterLink() +
-                '<a href="' + contactHref() + '">Contact</a>' +
-                '<a href="' + profileHref('/cv/') + '">Resume</a>' +
-                '<a href="' + profileHref('/privacy/') + '">Privacy</a>' +
-                '<a href="' + profileHref('/license/') + '">License</a>' +
+                footerNav +
               '</nav>' +
             '</div>' +
             '<div class="hr-footer-bottom">' +
