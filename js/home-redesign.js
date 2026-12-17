@@ -190,7 +190,7 @@
       var live = proj.url
         ? '<a class="hr-btn hr-btn-primary hr-btn-sm" href="' + escapeHtml(proj.url) + '" target="_blank" rel="noopener noreferrer">Live site <span class="hr-arrow" aria-hidden="true">→</span></a>'
         : '';
-      var caseStudy = '<a class="hr-btn hr-btn-ghost hr-btn-sm" href="/projects/' + escapeHtml(proj.slug) + '/">Case study</a>';
+      var caseStudy = '<a class="hr-btn hr-btn-ghost hr-btn-sm" href="https://agodev.agonmustafaj.com/projects/' + escapeHtml(proj.slug) + '/">Case study</a>';
       var img = '';
       if (proj.image) {
         var src640 = proj.image640 || '';
