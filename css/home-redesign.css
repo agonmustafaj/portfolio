@@ -580,19 +580,25 @@ body.site-redesign .hr-nav {
 /* Mobile: more composed circular portrait under CTAs */
 @media (max-width: 959px) {
   .hr-hero {
-    /* Keep AI portrait away from the About photo card below */
-    padding-bottom: 1.25rem;
+    /* Keep AI portrait + orbital rings fully inside the hero box.
+       overflow:hidden on .hr-hero clips anything past padding; rings use
+       inset -24%, so bottom padding must clear that overhang. */
+    padding-bottom: 2.5rem;
     min-height: 0;
   }
 
   .hr-hero-visual {
+    --hr-sculpture-size: min(72vw, 280px);
+    /* Outer dashed ring sits at inset -24%; reserve that space in-flow
+       so About never covers the cut-off arc at the bottom of the circle. */
+    --hr-sculpture-ring-overhang: calc(var(--hr-sculpture-size) * 0.28);
     min-height: 0;
     margin-top: 0.5rem;
-    padding: 1.25rem 0 0;
+    padding: var(--hr-sculpture-ring-overhang) 0 var(--hr-sculpture-ring-overhang);
   }
 
   .hr-sculpture {
-    width: min(72vw, 280px);
+    width: var(--hr-sculpture-size);
   }
 
   .hr-sculpture::before {
