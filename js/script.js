@@ -129,7 +129,8 @@
     { label: 'Home', href: AGODEV_ORIGIN + '/', page: 'home' },
     { label: 'Projects', href: AGODEV_ORIGIN + '/projects/', page: 'projects' },
     { label: 'Case Studies', href: AGODEV_ORIGIN + '/case-studies/', page: 'case-studies' },
-    { label: 'Services', href: AGODEV_ORIGIN + '/service/', page: 'services' }
+    { label: 'Services', href: AGODEV_ORIGIN + '/service/', page: 'services' },
+    { label: 'Agon Mustafaj', href: PROFILE_ORIGIN + '/', page: 'profile-home' }
   ];
 
   function isRedesignPage() {
@@ -179,13 +180,27 @@
       var langSwitch = typeof I18N !== 'undefined' ? I18N.langSwitcherMarkup() : '';
       var logoHref = homeHref();
       var logoAria = onAgodevHost() ? 'AgoDev Home' : 'Agon Mustafaj Home';
+      /* AgoDev shows the AM mark only; profile chrome keeps the full wordmark. */
+      var logoImg = onAgodevHost()
+        ? (
+          '<img src="' + assetHref('/assets/images/logo-nav-mark-168.png') + '" srcset="' +
+            assetHref('/assets/images/logo-nav-mark-168.png') + ' 82w, ' +
+            assetHref('/assets/images/logo-nav-mark-336.png') + ' 164w, ' +
+            assetHref('/assets/images/logo-nav-mark-536.png') + ' 263w" sizes="82px" alt="AgoDev" width="82" height="36" decoding="async">'
+        )
+        : (
+          '<img src="' + assetHref('/assets/images/logo-nav-dark-168.png') + '" srcset="' +
+            assetHref('/assets/images/logo-nav-dark-168.png') + ' 166w, ' +
+            assetHref('/assets/images/logo-nav-dark-336.png') + ' 333w, ' +
+            assetHref('/assets/images/logo-nav-dark-536.png') + ' 536w" sizes="(max-width: 1099px) min(168px, 46vw), 168px" alt="Agon Mustafaj" width="168" height="36" decoding="async">'
+        );
 
       header.innerHTML =
         '<div id="hr-progress" class="hr-progress" aria-hidden="true"></div>' +
         '<header id="hr-nav" class="hr-nav">' +
           '<div class="hr-container hr-nav-inner">' +
             '<a href="' + logoHref + '" class="hr-nav-logo" aria-label="' + logoAria + '">' +
-              '<img src="' + assetHref('/assets/images/logo-nav-dark-168.png') + '" srcset="' + assetHref('/assets/images/logo-nav-dark-168.png') + ' 166w, ' + assetHref('/assets/images/logo-nav-dark-336.png') + ' 333w, ' + assetHref('/assets/images/logo-nav-dark-536.png') + ' 536w" sizes="(max-width: 1099px) min(168px, 46vw), 168px" alt="Agon Mustafaj" width="168" height="36" decoding="async">' +
+              logoImg +
             '</a>' +
             '<nav class="hr-nav-links" aria-label="Main navigation">' + links + '</nav>' +
             '<div class="hr-nav-actions">' +
@@ -364,6 +379,7 @@
           '<a href="' + agodevHref('/projects/') + '">Projects</a>' +
           '<a href="' + agodevHref('/case-studies/') + '">Case Studies</a>' +
           '<a href="' + agodevHref('/service/') + '">Services</a>' +
+          '<a href="' + PROFILE_ORIGIN + '/">Agon Mustafaj</a>' +
           '<a href="' + agodevHref('/contact/') + '">Contact</a>'
         )
         : (
