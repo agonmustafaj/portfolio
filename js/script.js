@@ -5,6 +5,17 @@
 (function () {
   'use strict';
 
+  /* Pages that already load script.js pick up GA4 event tracking here.
+     The homepage loads analytics-events.js directly, because it does not use script.js. */
+  if (document.head && !window.__agonGaEvents && !document.querySelector('script[src*="analytics-events.js"]')) {
+    var gaEvents = document.createElement('script');
+    gaEvents.src = location.hostname === 'agodev.agonmustafaj.com'
+      ? 'https://agonmustafaj.com/js/analytics-events.js?v=20261217ga'
+      : '/js/analytics-events.js?v=20261217ga';
+    gaEvents.defer = true;
+    document.head.appendChild(gaEvents);
+  }
+
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const isTouchDevice = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
   const isMobile = window.innerWidth <= 1024;
@@ -840,6 +851,7 @@
       }).then(function () {
         if (success) success.classList.add('visible');
         form.reset();
+        document.dispatchEvent(new CustomEvent('agon:contact-success'));
       }).catch(function () {
         if (fail) fail.classList.add('visible');
       }).finally(function () {
