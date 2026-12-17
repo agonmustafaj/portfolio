@@ -98,12 +98,18 @@
     return onAgodevHost() ? PROFILE_ORIGIN + path : path;
   }
 
+  function agodevHref(path) {
+    if (!path || path.indexOf('http') === 0) return path;
+    return AGODEV_ORIGIN + path;
+  }
+
   function contactHref() {
-    return '/contact/';
+    /* Absolute on AgoDev so the portfolio-path rewriter cannot send Contact to the personal site. */
+    return onAgodevHost() ? agodevHref('/contact/') : '/contact/';
   }
 
   function homeHref() {
-    return onAgodevHost() ? '/' : profileHref('/');
+    return onAgodevHost() ? agodevHref('/') : profileHref('/');
   }
 
   /* Redesign chrome. Profile pages stay on the profile host; work stays on AgoDev. */
@@ -118,11 +124,12 @@
     { label: 'Blog', href: '/blog/', page: 'blog' }
   ];
 
+  /* Absolute AgoDev URLs: root-relative "/" is rewritten to agonmustafaj.com by AgoDev pages. */
   var agodevNavLinks = [
-    { label: 'Home', href: '/', page: 'home' },
-    { label: 'Projects', href: '/projects/', page: 'projects' },
-    { label: 'Case Studies', href: '/case-studies/', page: 'case-studies' },
-    { label: 'Services', href: '/service/', page: 'services' }
+    { label: 'Home', href: AGODEV_ORIGIN + '/', page: 'home' },
+    { label: 'Projects', href: AGODEV_ORIGIN + '/projects/', page: 'projects' },
+    { label: 'Case Studies', href: AGODEV_ORIGIN + '/case-studies/', page: 'case-studies' },
+    { label: 'Services', href: AGODEV_ORIGIN + '/service/', page: 'services' }
   ];
 
   function isRedesignPage() {
@@ -353,11 +360,11 @@
     if (isRedesignPage()) {
       var footerNav = onAgodevHost()
         ? (
-          '<a href="/">Home</a>' +
-          '<a href="/projects/">Projects</a>' +
-          '<a href="/case-studies/">Case Studies</a>' +
-          '<a href="/service/">Services</a>' +
-          '<a href="/contact/">Contact</a>'
+          '<a href="' + agodevHref('/') + '">Home</a>' +
+          '<a href="' + agodevHref('/projects/') + '">Projects</a>' +
+          '<a href="' + agodevHref('/case-studies/') + '">Case Studies</a>' +
+          '<a href="' + agodevHref('/service/') + '">Services</a>' +
+          '<a href="' + agodevHref('/contact/') + '">Contact</a>'
         )
         : (
           '<a href="' + profileHref('/about/') + '">About</a>' +
@@ -725,7 +732,7 @@
         if (skill.project) {
           const proj = projects.find(function (p) { return p.title === skill.project; });
           if (proj) {
-            projectHTML = '<div class="skill-project">' + tx('ui.relatedProject', 'Related project:') + ' <a href="' + (onAgodevHost() ? '/projects/' + proj.slug + '/' : 'https://agodev.agonmustafaj.com/projects/' + proj.slug + '/') + '">' + skill.project + '</a></div>';
+            projectHTML = '<div class="skill-project">' + tx('ui.relatedProject', 'Related project:') + ' <a href="' + agodevHref('/projects/' + proj.slug + '/') + '">' + skill.project + '</a></div>';
           }
         }
 
